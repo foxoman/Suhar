@@ -1,4 +1,4 @@
-# Known limitations (version 2.1)
+# Known limitations (version 2.10)
 
 I would rather list these here than have you find them in production.
 
@@ -117,6 +117,19 @@ I would rather list these here than have you find them in production.
   word spaces. There is no rule in the font for where a kashida may go.
 - The neighbour forms are judged by me from renderings. They are easy to switch off (`font-feature-settings:
   "calt" 0`).
+
+## Expansion axis and larger dots (2.10)
+
+- **The variable font files were renamed** (the axis tag is part of the name). CSS or code that loads
+  `Suhar[XPND,opsz,wght]` or `SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght]` by file name must be updated.
+- The expansion axis is in the variable fonts only. There are no static "Expanded" files, and Retro Nim UI cannot
+  set a variable axis, so an app built with it cannot use the axis yet.
+- The axis widens letters and spacing by a fixed proportion. It is not a redrawn wide design, and whether it
+  helps a reader has not been tested with readers.
+- Suhar Condensed, Suhar Mono, Suhar Naskh Display and the Caption and Typewriter families have no expansion axis.
+- With larger dots, a line of text is the same width, but the dots under ب ي reach about 10 units lower.
+- The default fonts were not made as wide or as heavy as Readex Pro; see `reports/readex-comparison.md` for why.
+- These changes follow measurements and my reading of renderings. They have not been seen on a phone or in print.
 
 ## Suhar on screen
 

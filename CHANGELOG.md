@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.10 (November 2026)
+
+After a study of Readex Pro (`reports/readex-comparison.md`).
+
+**All families**
+- Larger dots: the Arabic dot is 7 to 12 % larger, the full stop, colon and the dot of i and j 8 % larger.
+
+**Variable fonts**
+- New expansion axis `XPND` (0 to 100, default 0) in Suhar, Suhar Naskh, Suhar Sahafa and Suhar Sahafa Headline:
+  wider letters and looser spacing at the same weight. The file names changed, for example
+  `Suhar[XPND,opsz,wght].ttf` and `SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf`.
+
+**Suhar Mono**
+- Initial and medial م sit on the baseline with a full loop. The cell is unchanged.
+
+**Suhar and Suhar Condensed**
+- The loops of ص ض ط ظ are a little taller.
+
 ## 2.9 (November 2026)
 
 **Suhar and Suhar Condensed, tuned for interfaces** (measured against IBM Plex Sans Arabic, `reports/plex-comparison.md`)

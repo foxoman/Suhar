@@ -9,7 +9,7 @@ stories sail from. I started it as the interface font of [Retro Nim UI](https://
 and of my terminal editor ned, and it grew into a family for screens, bilingual signage and print.
 
 - Designer: Sultan Al Isaiee ([@foxoman](https://github.com/foxoman), <https://www.foxoman.net>)
-- Version 2.9 · SIL Open Font License 1.1
+- Version 2.10 · SIL Open Font License 1.1
 - Scripts: Latin (extended, Vietnamese, transliteration), Arabic (Arabic, Persian, Urdu, Kurdish, Pashto,
   Sindhi, Uyghur, Jawi, Quranic marks), Greek (monotonic and polytonic), Cyrillic, Hebrew with points
 - 2,469 characters in Suhar, 13,064 in the Nerd builds
@@ -39,8 +39,8 @@ them keeps one colour and one height:
 | **Suhar Nerd**, **Suhar Nerd Mono**, **Suhar Nerd Condensed**, **Suhar Nerd Sahafa**, **Suhar Nerd Sahafa Headline** | the same with the Nerd Fonts 3.5.1 icons | as their base family |
 | **Suhar Pixel 8–13**, **Suhar Mono Pixel 12/14** | one exact pixel size each, no blur | Regular, Bold |
 
-Variable fonts: `Suhar[opsz,wght]`, `SuharCondensed[opsz,wght]`, `SuharNaskh[CTRS,GRAD,TATW,opsz,wght]`,
-`SuharNaskhDisplay[wght]`, `SuharSahafa[CTRS,GRAD,TATW,opsz,wght]`, `SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght]`,
+Variable fonts: `Suhar[XPND,opsz,wght]`, `SuharCondensed[opsz,wght]`, `SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght]`,
+`SuharNaskhDisplay[wght]`, `SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght]`, `SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght]`,
 `SuharMono[wght]` and their italics (weight 400–700, optical size 8–72, grade −50 to 50, tatweel 0–100,
 contrast −50 to 50).
 
@@ -122,6 +122,19 @@ of the same kind, and changed what the numbers showed: the loops of ص ط are as
 sit on the baseline with a full loop, the teeth are a little lower, the dots larger, the word space narrower, and
 the Latin ascenders stand above the capitals. The measurements are in
 [`reports/plex-comparison.md`](reports/plex-comparison.md). Nothing was copied from Plex.
+
+### Wider letters when you need them
+
+In 2.10 I studied Readex Pro, a face built on the idea that wider letters and looser spacing help many readers. Two
+things came out of it. The dots are larger in every family. And the variable fonts of Suhar, Suhar Naskh, Suhar
+Sahafa and Suhar Sahafa Headline have an expansion axis, `XPND`, from 0 to 100:
+
+```css
+.easy-read { font-variation-settings: "XPND" 60; }   /* wider letters, looser spacing, same weight */
+```
+
+At 0 the font is unchanged. The measurements are in [`reports/readex-comparison.md`](reports/readex-comparison.md).
+Nothing was copied from Readex Pro.
 
 ### In an app (Retro Nim UI)
 
@@ -208,7 +221,7 @@ Install either the static fonts or the variable fonts of a family, not both: the
 ```css
 @font-face {
   font-family: "Suhar";
-  src: url("Suhar[opsz,wght].woff2") format("woff2");
+  src: url("Suhar[XPND,opsz,wght].woff2") format("woff2");
   font-weight: 400 700;
 }
 body { font-family: "Suhar", system-ui, sans-serif; }
@@ -261,7 +274,7 @@ python tools/make_docs.py                             # coverage tables, specime
 
 ## Checked, and not checked
 
-Each release runs 3,160 automatic checks on the built files: naming, metrics, hinting, shaping in every
+Each release runs 3,181 automatic checks on the built files: naming, metrics, hinting, shaping in every
 script, mark placement, kerning, the space between words in every style (`reports/word-spacing.md`), the Mono grid, the pixel fonts, the variable fonts, and loading in Retro Nim
 UI. The report is `reports/validation.md`.
 

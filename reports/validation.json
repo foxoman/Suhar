@@ -1,5 +1,5 @@
 {
- "passed": 3160,
+ "passed": 3181,
  "failed": 0,
  "results": [
   [
@@ -12604,31 +12604,31 @@
   ],
   [
    "tables",
-   "Suhar-Italic[opsz,wght].ttf: GSUB",
+   "Suhar-Italic[XPND,opsz,wght].ttf: GSUB",
    true,
    ""
   ],
   [
    "tables",
-   "Suhar-Italic[opsz,wght].ttf: GPOS",
+   "Suhar-Italic[XPND,opsz,wght].ttf: GPOS",
    true,
    ""
   ],
   [
    "tables",
-   "Suhar-Italic[opsz,wght].ttf: GDEF",
+   "Suhar-Italic[XPND,opsz,wght].ttf: GDEF",
    true,
    ""
   ],
   [
    "metrics",
-   "Suhar-Italic[opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
+   "Suhar-Italic[XPND,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
    true,
    "(940, -360, 940, -360, 1200, 440)"
   ],
   [
    "sanitizer",
-   "Suhar-Italic[opsz,wght].ttf: OpenType Sanitizer",
+   "Suhar-Italic[XPND,opsz,wght].ttf: OpenType Sanitizer",
    true,
    "b''"
   ],
@@ -12778,31 +12778,31 @@
   ],
   [
    "tables",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: GSUB",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GSUB",
    true,
    ""
   ],
   [
    "tables",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: GPOS",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GPOS",
    true,
    ""
   ],
   [
    "tables",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: GDEF",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GDEF",
    true,
    ""
   ],
   [
    "metrics",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
    true,
    "(940, -360, 940, -360, 1200, 440)"
   ],
   [
    "sanitizer",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: OpenType Sanitizer",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: OpenType Sanitizer",
    true,
    "b''"
   ],
@@ -12838,181 +12838,181 @@
   ],
   [
    "tables",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: GSUB",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GSUB",
    true,
    ""
   ],
   [
    "tables",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: GPOS",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GPOS",
    true,
    ""
   ],
   [
    "tables",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: GDEF",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GDEF",
    true,
    ""
   ],
   [
    "metrics",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
    true,
    "(940, -360, 940, -360, 1200, 440)"
   ],
   [
    "sanitizer",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: OpenType Sanitizer",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: OpenType Sanitizer",
    true,
    "b''"
   ],
   [
    "tables",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: GSUB",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GSUB",
    true,
    ""
   ],
   [
    "tables",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: GPOS",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GPOS",
    true,
    ""
   ],
   [
    "tables",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: GDEF",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GDEF",
    true,
    ""
   ],
   [
    "metrics",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
    true,
    "(940, -360, 940, -360, 1200, 440)"
   ],
   [
    "sanitizer",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: OpenType Sanitizer",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: OpenType Sanitizer",
    true,
    "b''"
   ],
   [
    "tables",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: GSUB",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GSUB",
    true,
    ""
   ],
   [
    "tables",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: GPOS",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GPOS",
    true,
    ""
   ],
   [
    "tables",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: GDEF",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GDEF",
    true,
    ""
   ],
   [
    "metrics",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
    true,
    "(940, -360, 940, -360, 1200, 440)"
   ],
   [
    "sanitizer",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: OpenType Sanitizer",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: OpenType Sanitizer",
    true,
    "b''"
   ],
   [
    "tables",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: GSUB",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GSUB",
    true,
    ""
   ],
   [
    "tables",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: GPOS",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GPOS",
    true,
    ""
   ],
   [
    "tables",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: GDEF",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GDEF",
    true,
    ""
   ],
   [
    "metrics",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
    true,
    "(940, -360, 940, -360, 1200, 440)"
   ],
   [
    "sanitizer",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: OpenType Sanitizer",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: OpenType Sanitizer",
    true,
    "b''"
   ],
   [
    "tables",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: GSUB",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GSUB",
    true,
    ""
   ],
   [
    "tables",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: GPOS",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GPOS",
    true,
    ""
   ],
   [
    "tables",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: GDEF",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: GDEF",
    true,
    ""
   ],
   [
    "metrics",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
    true,
    "(940, -360, 940, -360, 1200, 440)"
   ],
   [
    "sanitizer",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: OpenType Sanitizer",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: OpenType Sanitizer",
    true,
    "b''"
   ],
   [
    "tables",
-   "Suhar[opsz,wght].ttf: GSUB",
+   "Suhar[XPND,opsz,wght].ttf: GSUB",
    true,
    ""
   ],
   [
    "tables",
-   "Suhar[opsz,wght].ttf: GPOS",
+   "Suhar[XPND,opsz,wght].ttf: GPOS",
    true,
    ""
   ],
   [
    "tables",
-   "Suhar[opsz,wght].ttf: GDEF",
+   "Suhar[XPND,opsz,wght].ttf: GDEF",
    true,
    ""
   ],
   [
    "metrics",
-   "Suhar[opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
+   "Suhar[XPND,opsz,wght].ttf: vertical metrics (typo = hhea = 940/-360, USE_TYPO_METRICS, win (1200, 440))",
    true,
    "(940, -360, 940, -360, 1200, 440)"
   ],
   [
    "sanitizer",
-   "Suhar[opsz,wght].ttf: OpenType Sanitizer",
+   "Suhar[XPND,opsz,wght].ttf: OpenType Sanitizer",
    true,
    "b''"
   ],
@@ -14634,7 +14634,7 @@
    "arabic marks",
    "kasra attaches below beh",
    true,
-   "[('uni0650', 0, 441, -194), ('uni0628', 882, 0, 0)]"
+   "[('uni0650', 0, 441, -207), ('uni0628', 882, 0, 0)]"
   ],
   [
    "arabic marks",
@@ -14794,7 +14794,7 @@
   ],
   [
    "variable",
-   "Suhar-Italic[opsz,wght].ttf: has every glyph of the static font",
+   "Suhar-Italic[XPND,opsz,wght].ttf: has every glyph of the static font",
    true,
    "[]"
   ],
@@ -14824,7 +14824,7 @@
   ],
   [
    "variable",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: has every glyph of the static font",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: has every glyph of the static font",
    true,
    "[]"
   ],
@@ -14836,37 +14836,37 @@
   ],
   [
    "variable",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: has every glyph of the static font",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: has every glyph of the static font",
    true,
    "[]"
   ],
   [
    "variable",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: has every glyph of the static font",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: has every glyph of the static font",
    true,
    "[]"
   ],
   [
    "variable",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: has every glyph of the static font",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: has every glyph of the static font",
    true,
    "[]"
   ],
   [
    "variable",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: has every glyph of the static font",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: has every glyph of the static font",
    true,
    "[]"
   ],
   [
    "variable",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: has every glyph of the static font",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: has every glyph of the static font",
    true,
    "[]"
   ],
   [
    "variable",
-   "Suhar[opsz,wght].ttf: has every glyph of the static font",
+   "Suhar[XPND,opsz,wght].ttf: has every glyph of the static font",
    true,
    "[]"
   ],
@@ -15010,19 +15010,19 @@
   ],
   [
    "variable",
-   "Suhar-Italic[opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0)}",
+   "Suhar-Italic[XPND,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'XPND': (0.0, 0.0, 100.0)}",
    true,
    ""
   ],
   [
    "variable",
-   "Suhar-Italic[opsz,wght].ttf: wght 700 renders heavier than 400",
+   "Suhar-Italic[XPND,opsz,wght].ttf: wght 700 renders heavier than 400",
    true,
    "(1530044, 2367846)"
   ],
   [
    "variable",
-   "Suhar-Italic[opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
+   "Suhar-Italic[XPND,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
    true,
    "(4586, 4090)"
   ],
@@ -15088,19 +15088,19 @@
   ],
   [
    "variable",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0)}",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0), 'XPND': (0.0, 0.0, 100.0)}",
    true,
    ""
   ],
   [
    "variable",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: wght 700 renders heavier than 400",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: wght 700 renders heavier than 400",
    true,
    "(1530044, 2367846)"
   ],
   [
    "variable",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
    true,
    "(4586, 4090)"
   ],
@@ -15118,109 +15118,109 @@
   ],
   [
    "variable",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0)}",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0), 'XPND': (0.0, 0.0, 100.0)}",
    true,
    ""
   ],
   [
    "variable",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: wght 700 renders heavier than 400",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: wght 700 renders heavier than 400",
    true,
    "(1516345, 2324237)"
   ],
   [
    "variable",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
    true,
    "(4525, 4031)"
   ],
   [
    "variable",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0)}",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0), 'XPND': (0.0, 0.0, 100.0)}",
    true,
    ""
   ],
   [
    "variable",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: wght 700 renders heavier than 400",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: wght 700 renders heavier than 400",
    true,
    "(1655769, 2383783)"
   ],
   [
    "variable",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
    true,
    "(4975, 4449)"
   ],
   [
    "variable",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0)}",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0), 'XPND': (0.0, 0.0, 100.0)}",
    true,
    ""
   ],
   [
    "variable",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: wght 700 renders heavier than 400",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: wght 700 renders heavier than 400",
    true,
    "(1661857, 2388595)"
   ],
   [
    "variable",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
    true,
    "(4775, 4258)"
   ],
   [
    "variable",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0)}",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0), 'XPND': (0.0, 0.0, 100.0)}",
    true,
    ""
   ],
   [
    "variable",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: wght 700 renders heavier than 400",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: wght 700 renders heavier than 400",
    true,
    "(1679519, 2404477)"
   ],
   [
    "variable",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
    true,
    "(4588, 4074)"
   ],
   [
    "variable",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0)}",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'GRAD': (-50.0, 0.0, 50.0), 'TATW': (0.0, 0.0, 100.0), 'CTRS': (-50.0, 0.0, 50.0), 'XPND': (0.0, 0.0, 100.0)}",
    true,
    ""
   ],
   [
    "variable",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: wght 700 renders heavier than 400",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: wght 700 renders heavier than 400",
    true,
    "(1678126, 2403361)"
   ],
   [
    "variable",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
    true,
    "(4798, 4276)"
   ],
   [
    "variable",
-   "Suhar[opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0)}",
+   "Suhar[XPND,opsz,wght].ttf: axes {'wght': (400.0, 400.0, 700.0), 'opsz': (8.0, 14.0, 72.0), 'XPND': (0.0, 0.0, 100.0)}",
    true,
    ""
   ],
   [
    "variable",
-   "Suhar[opsz,wght].ttf: wght 700 renders heavier than 400",
+   "Suhar[XPND,opsz,wght].ttf: wght 700 renders heavier than 400",
    true,
    "(1516345, 2324237)"
   ],
   [
    "variable",
-   "Suhar[opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
+   "Suhar[XPND,opsz,wght].ttf: opsz 8 is spaced wider than opsz 72",
    true,
    "(4525, 4031)"
   ],
@@ -15468,7 +15468,7 @@
    "family",
    "Condensed is 12-25 % narrower than Suhar, width class 3",
    true,
-   "0.793"
+   "0.792"
   ],
   [
    "family",
@@ -16168,13 +16168,13 @@
   ],
   [
    "variable",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: built with a weight axis and (nearly) the full character set",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: built with a weight axis and (nearly) the full character set",
    true,
    ""
   ],
   [
    "variable",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: built with a weight axis and (nearly) the full character set",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: built with a weight axis and (nearly) the full character set",
    true,
    ""
   ],
@@ -16236,7 +16236,7 @@
    "naskh",
    "the raised letter and its dot stay inside the ascender",
    true,
-   "(6, 308, 322, 807)"
+   "(6, 308, 329, 820)"
   ],
   [
    "naskh",
@@ -16254,7 +16254,7 @@
    "mono",
    "Mono draws its own ص: a lower, longer loop than the Sans drawing rescaled to the cell would give",
    true,
-   "((-8, 8, 555, 288), (-8, 12, 934, 408))"
+   "((-8, 8, 555, 288), (-8, 12, 934, 421))"
   ],
   [
    "mono",
@@ -16386,7 +16386,7 @@
    "sahafa",
    "Sahafa Regular: the loop of feh stays open (counter of at least 9840 square units)",
    true,
-   "[8548, 42458, 139922]"
+   "[9694, 42458, 139922]"
   ],
   [
    "sahafa",
@@ -16410,13 +16410,13 @@
    "sahafa",
    "Sahafa Regular: the loop of qaf stays open (counter of at least 9840 square units)",
    true,
-   "[8548, 8548, 34606, 204453]"
+   "[9694, 9694, 34606, 204453]"
   ],
   [
    "sahafa",
    "Sahafa Regular: the loop of teh marbuta stays open (counter of at least 9840 square units)",
    true,
-   "[8548, 8548, 50183, 141089]"
+   "[9834, 9834, 50183, 141089]"
   ],
   [
    "sahafa",
@@ -16440,7 +16440,7 @@
    "sahafa",
    "Sahafa Regular: i keeps a separate dot",
    true,
-   "[14042.0, 58812.33333333333]"
+   "[16384.0, 58812.33333333333]"
   ],
   [
    "sahafa",
@@ -16488,7 +16488,7 @@
    "sahafa",
    "Sahafa Medium: the loop of feh stays open (counter of at least 7675 square units)",
    true,
-   "[10912, 34302, 146544]"
+   "[12432, 34302, 146544]"
   ],
   [
    "sahafa",
@@ -16512,13 +16512,13 @@
    "sahafa",
    "Sahafa Medium: the loop of qaf stays open (counter of at least 7675 square units)",
    true,
-   "[10981, 11060, 26908, 230224]"
+   "[12358, 12358, 26908, 230224]"
   ],
   [
    "sahafa",
    "Sahafa Medium: the loop of teh marbuta stays open (counter of at least 7675 square units)",
    true,
-   "[10912, 10912, 41349, 147826]"
+   "[12358, 12358, 41349, 147826]"
   ],
   [
    "sahafa",
@@ -16542,7 +16542,7 @@
    "sahafa",
    "Sahafa Medium: i keeps a separate dot",
    true,
-   "[19596.0, 69862.41666666666]"
+   "[22950.0, 69862.41666666666]"
   ],
   [
    "sahafa",
@@ -16590,7 +16590,7 @@
    "sahafa",
    "Sahafa SemiBold: the loop of feh stays open (counter of at least 6101 square units)",
    true,
-   "[12996, 27115, 152582]"
+   "[14651, 27115, 152582]"
   ],
   [
    "sahafa",
@@ -16614,13 +16614,13 @@
    "sahafa",
    "Sahafa SemiBold: the loop of qaf stays open (counter of at least 6101 square units)",
    true,
-   "[12910, 12996, 20394, 252802]"
+   "[14651, 14651, 20394, 252802]"
   ],
   [
    "sahafa",
    "Sahafa SemiBold: the loop of teh marbuta stays open (counter of at least 6101 square units)",
    true,
-   "[12996, 12996, 33723, 154380]"
+   "[14651, 14651, 33723, 154380]"
   ],
   [
    "sahafa",
@@ -16638,7 +16638,7 @@
    "sahafa",
    "Sahafa SemiBold: i keeps a separate dot",
    true,
-   "[25428.0, 79277.0]"
+   "[29568.0, 79277.0]"
   ],
   [
    "sahafa",
@@ -16686,7 +16686,7 @@
    "sahafa",
    "Sahafa Bold: the loop of feh stays open (counter of at least 4920 square units)",
    true,
-   "[14742, 20730, 158204]"
+   "[16320, 20730, 158204]"
   ],
   [
    "sahafa",
@@ -16710,13 +16710,13 @@
    "sahafa",
    "Sahafa Bold: the loop of qaf stays open (counter of at least 4920 square units)",
    true,
-   "[14651, 14681, 14742, 274702]"
+   "[14681, 16405, 16502, 274702]"
   ],
   [
    "sahafa",
    "Sahafa Bold: the loop of teh marbuta stays open (counter of at least 4920 square units)",
    true,
-   "[14651, 14742, 27149, 161013]"
+   "[16405, 16405, 27149, 161013]"
   ],
   [
    "sahafa",
@@ -16734,7 +16734,7 @@
    "sahafa",
    "Sahafa Bold: i keeps a separate dot",
    true,
-   "[31648.0, 88590.33333333334]"
+   "[36828.0, 88590.33333333334]"
   ],
   [
    "sahafa",
@@ -16782,7 +16782,7 @@
    "sahafa",
    "SahafaHeadline Regular: the loop of feh stays open (counter of at least 9840 square units)",
    true,
-   "[24, 9188, 39132, 133757]"
+   "[24, 10586, 39132, 133757]"
   ],
   [
    "sahafa",
@@ -16806,13 +16806,13 @@
    "sahafa",
    "SahafaHeadline Regular: the loop of qaf stays open (counter of at least 9840 square units)",
    true,
-   "[15, 9250, 9324, 31521, 196198]"
+   "[15, 10440, 10519, 31521, 196198]"
   ],
   [
    "sahafa",
    "SahafaHeadline Regular: the loop of teh marbuta stays open (counter of at least 9840 square units)",
    true,
-   "[40, 9250, 9324, 45721, 134152]"
+   "[40, 10519, 10519, 45721, 134152]"
   ],
   [
    "sahafa",
@@ -16836,7 +16836,7 @@
    "sahafa",
    "SahafaHeadline Regular: i keeps a separate dot",
    true,
-   "[15120.0, 59694.33333333333]"
+   "[17680.0, 59694.33333333333]"
   ],
   [
    "sahafa",
@@ -16884,7 +16884,7 @@
    "sahafa",
    "SahafaHeadline Medium: the loop of feh stays open (counter of at least 7675 square units)",
    true,
-   "[40, 11703, 30672, 140062]"
+   "[40, 13364, 30672, 140062]"
   ],
   [
    "sahafa",
@@ -16908,13 +16908,13 @@
    "sahafa",
    "SahafaHeadline Medium: the loop of qaf stays open (counter of at least 7675 square units)",
    true,
-   "[5, 7, 11857, 11857, 23837, 222137]"
+   "[5, 7, 13350, 13439, 23837, 222137]"
   ],
   [
    "sahafa",
    "SahafaHeadline Medium: the loop of teh marbuta stays open (counter of at least 7675 square units)",
    true,
-   "[78, 11857, 11857, 36606, 140149]"
+   "[78, 13275, 13275, 36606, 140149]"
   ],
   [
    "sahafa",
@@ -16938,7 +16938,7 @@
    "sahafa",
    "SahafaHeadline Medium: i keeps a separate dot",
    true,
-   "[21000.0, 70763.83333333333]"
+   "[24300.0, 70763.83333333333]"
   ],
   [
    "sahafa",
@@ -16986,7 +16986,7 @@
    "sahafa",
    "SahafaHeadline SemiBold: the loop of feh stays open (counter of at least 6101 square units)",
    true,
-   "[22, 14105, 23379, 145765]"
+   "[22, 15648, 23379, 145765]"
   ],
   [
    "sahafa",
@@ -17010,13 +17010,13 @@
    "sahafa",
    "SahafaHeadline SemiBold: the loop of qaf stays open (counter of at least 6101 square units)",
    true,
-   "[7, 14105, 14105, 17065, 244592]"
+   "[7, 15744, 15744, 17065, 244592]"
   ],
   [
    "sahafa",
    "SahafaHeadline SemiBold: the loop of teh marbuta stays open (counter of at least 6101 square units)",
    true,
-   "[76, 14014, 14105, 28746, 146197]"
+   "[76, 15730, 15826, 28746, 146197]"
   ],
   [
    "sahafa",
@@ -17034,7 +17034,7 @@
    "sahafa",
    "SahafaHeadline SemiBold: i keeps a separate dot",
    true,
-   "[27334.0, 80925.83333333333]"
+   "[31620.0, 80925.83333333333]"
   ],
   [
    "sahafa",
@@ -17082,7 +17082,7 @@
    "sahafa",
    "SahafaHeadline Bold: the loop of feh stays open (counter of at least 4920 square units)",
    true,
-   "[20, 15908, 16925, 151199]"
+   "[20, 16925, 17748, 151199]"
   ],
   [
    "sahafa",
@@ -17106,13 +17106,13 @@
    "sahafa",
    "SahafaHeadline Bold: the loop of qaf stays open (counter of at least 4920 square units)",
    true,
-   "[12, 11131, 15908, 15908, 265474]"
+   "[12, 11131, 17646, 17748, 265474]"
   ],
   [
    "sahafa",
    "SahafaHeadline Bold: the loop of teh marbuta stays open (counter of at least 4920 square units)",
    true,
-   "[101, 15908, 15908, 21722, 152774]"
+   "[101, 17646, 17748, 21722, 152774]"
   ],
   [
    "sahafa",
@@ -17130,7 +17130,7 @@
    "sahafa",
    "SahafaHeadline Bold: i keeps a separate dot",
    true,
-   "[33930.0, 90050.66666666666]"
+   "[39480.0, 90050.66666666666]"
   ],
   [
    "sahafa",
@@ -17142,7 +17142,7 @@
    "sahafa",
    "Headline sets tighter than Text (3 to 12 % narrower)",
    true,
-   "(9273, 8761)"
+   "(9293, 8781)"
   ],
   [
    "sahafa",
@@ -17200,13 +17200,13 @@
   ],
   [
    "sahafa",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: weight, optical size, grade, tatweel and contrast axes, no glyph dropped",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: weight, optical size, grade, tatweel and contrast axes, no glyph dropped",
    true,
    ""
   ],
   [
    "sahafa",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: weight, optical size, grade, tatweel and contrast axes, no glyph dropped",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: weight, optical size, grade, tatweel and contrast axes, no glyph dropped",
    true,
    ""
   ],
@@ -17236,13 +17236,13 @@
   ],
   [
    "sahafa",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: weight, optical size, grade, tatweel and contrast axes, no glyph dropped",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: weight, optical size, grade, tatweel and contrast axes, no glyph dropped",
    true,
    ""
   ],
   [
    "sahafa",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: weight, optical size, grade, tatweel and contrast axes, no glyph dropped",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: weight, optical size, grade, tatweel and contrast axes, no glyph dropped",
    true,
    ""
   ],
@@ -17302,27 +17302,27 @@
   ],
   [
    "sahafa",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: ink traps in the glyphs whose sixteen masters match (more than 40)",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: ink traps in the glyphs whose eighteen masters match (more than 40)",
    true,
-   "95"
+   "85"
   ],
   [
    "sahafa",
-   "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: ink traps in the glyphs whose sixteen masters match (more than 40)",
+   "SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: ink traps in the glyphs whose eighteen masters match (more than 40)",
    true,
-   "74"
+   "72"
   ],
   [
    "sahafa",
-   "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf: ink traps in the glyphs whose sixteen masters match (more than 40)",
+   "SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: ink traps in the glyphs whose eighteen masters match (more than 40)",
    true,
-   "81"
+   "80"
   ],
   [
    "sahafa",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: ink traps in the glyphs whose sixteen masters match (more than 40)",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: ink traps in the glyphs whose eighteen masters match (more than 40)",
    true,
-   "71"
+   "68"
   ],
   [
    "sahafa",
@@ -17422,61 +17422,61 @@
   ],
   [
    "optical",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: a grade changes the stroke (-50 lighter, +50 heavier) and no advance width",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: a grade changes the stroke (-50 lighter, +50 heavier) and no advance width",
    true,
    "(0, 96, 103, 110)"
   ],
   [
    "optical",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: thin strokes thicker in the caption size and finer in the display size",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: thin strokes thicker in the caption size and finer in the display size",
    true,
    "(78, 69, 61)"
   ],
   [
    "optical",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: the caption size is set looser than the display size",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: the caption size is set looser than the display size",
    true,
    "(880, 792)"
   ],
   [
    "optical",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: a grade changes the stroke (-50 lighter, +50 heavier) and no advance width",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: a grade changes the stroke (-50 lighter, +50 heavier) and no advance width",
    true,
    "(0, 101, 109, 117)"
   ],
   [
    "optical",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: thin strokes thicker in the caption size and finer in the display size",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: thin strokes thicker in the caption size and finer in the display size",
    true,
    "(78, 71, 66)"
   ],
   [
    "optical",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: the caption size is set looser than the display size",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: the caption size is set looser than the display size",
    true,
    "(837, 752)"
   ],
   [
    "optical",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: a grade changes no advance width",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: a grade changes no advance width",
    true,
    "0"
   ],
   [
    "optical",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: optical size axis 8-72, thin strokes thicker at 8 than at 72",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: optical size axis 8-72, thin strokes thicker at 8 than at 72",
    true,
    "(58, 47)"
   ],
   [
    "optical",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: a grade changes no advance width",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: a grade changes no advance width",
    true,
    "0"
   ],
   [
    "optical",
-   "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: optical size axis 8-72, thin strokes thicker at 8 than at 72",
+   "SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: optical size axis 8-72, thin strokes thicker at 8 than at 72",
    true,
    "(66, 58)"
   ],
@@ -17496,7 +17496,7 @@
    "neighbour",
    "Sahafa: the narrow forms shorten the word",
    true,
-   "(1814, 1746)"
+   "(1833, 1762)"
   ],
   [
    "neighbour",
@@ -17514,7 +17514,7 @@
    "neighbour",
    "Naskh: the narrow forms shorten the word",
    true,
-   "(1949, 1917)"
+   "(1983, 1943)"
   ],
   [
    "neighbour",
@@ -17640,7 +17640,7 @@
    "print",
    "print proof PDF written, with the fonts embedded",
    true,
-   "1238208"
+   "1662829"
   ],
   [
    "families",
@@ -17790,19 +17790,19 @@
    "justification",
    "kashida justification fills a line without passing its width",
    true,
-   "141.7"
+   "141.8"
   ],
   [
    "release",
    "specimen PDF written",
    true,
-   "236919"
+   "236930"
   ],
   [
    "release",
    "specimen site written",
    true,
-   "11064"
+   "11285"
   ],
   [
    "release",
@@ -17832,7 +17832,7 @@
    "body text",
    "Sahafa sets at least 5 % more text on a line than Suhar Naskh",
    true,
-   "(32021, 34596)"
+   "(32043, 34629)"
   ],
   [
    "body text",
@@ -17842,37 +17842,37 @@
   ],
   [
    "tatweel",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: at TATW 100 a letter that joins forward is 140 units longer, the join still reaches its left edge, and a letter that does not join forward is unchanged",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: at TATW 100 a letter that joins forward is 140 units longer, the join still reaches its left edge, and a letter that does not join forward is unchanged",
    true,
    "(268, 408)"
   ],
   [
    "contrast",
-   "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf: CTRS -50 gives thicker thin strokes than +50, the baseline stroke changes little",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: CTRS -50 gives thicker thin strokes than +50, the baseline stroke changes little",
    true,
    "(74, 64, 101, 104)"
   ],
   [
    "tatweel",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: at TATW 100 a letter that joins forward is 140 units longer, the join still reaches its left edge, and a letter that does not join forward is unchanged",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: at TATW 100 a letter that joins forward is 140 units longer, the join still reaches its left edge, and a letter that does not join forward is unchanged",
    true,
    "(315, 455)"
   ],
   [
    "contrast",
-   "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf: CTRS -50 gives thicker thin strokes than +50, the baseline stroke changes little",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: CTRS -50 gives thicker thin strokes than +50, the baseline stroke changes little",
    true,
    "(56, 50, 98, 103)"
   ],
   [
    "tatweel",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: at TATW 100 a letter that joins forward is 140 units longer, the join still reaches its left edge, and a letter that does not join forward is unchanged",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: at TATW 100 a letter that joins forward is 140 units longer, the join still reaches its left edge, and a letter that does not join forward is unchanged",
    true,
-   "(250, 390)"
+   "(252, 392)"
   ],
   [
    "contrast",
-   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf: CTRS -50 gives thicker thin strokes than +50, the baseline stroke changes little",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: CTRS -50 gives thicker thin strokes than +50, the baseline stroke changes little",
    true,
    "(73, 69, 107, 110)"
   ],
@@ -18036,7 +18036,7 @@
    "marks",
    "Bold: damma still sits at the same height over sad (its lowest point 440 to 520 above the baseline)",
    true,
-   "495"
+   "503"
   ],
   [
    "app fonts",
@@ -18048,7 +18048,7 @@
    "app fonts",
    "SuharApp-Bold: under 300 KB, unhinted, every advance equal to the release font, Arabic presentation forms and UI icons present",
    true,
-   "(260, True, 1929)"
+   "(258, True, 1929)"
   ],
   [
    "app fonts",
@@ -18060,7 +18060,7 @@
    "app fonts",
    "SuharApp-BoldItalic: under 300 KB, unhinted, every advance equal to the release font, Arabic presentation forms and UI icons present",
    true,
-   "(266, True, 1929)"
+   "(267, True, 1929)"
   ],
   [
    "app fonts",
@@ -18090,7 +18090,7 @@
    "app fonts",
    "SuharAppRead-Regular: under 320 KB, unhinted, every advance equal to the release font, Arabic presentation forms and UI icons present",
    true,
-   "(270, True, 1929)"
+   "(271, True, 1929)"
   ],
   [
    "app fonts",
@@ -18102,13 +18102,13 @@
    "app fonts",
    "SuharAppRead-Italic: under 320 KB, unhinted, every advance equal to the release font, Arabic presentation forms and UI icons present",
    true,
-   "(273, True, 1929)"
+   "(274, True, 1929)"
   ],
   [
    "app fonts",
    "SuharAppRead-BoldItalic: under 320 KB, unhinted, every advance equal to the release font, Arabic presentation forms and UI icons present",
    true,
-   "(280, True, 1929)"
+   "(281, True, 1929)"
   ],
   [
    "app fonts",
@@ -18180,7 +18180,7 @@
    "interface",
    "Suhar-Regular: the loop of sad is at least as tall as a tooth of beh less 10 units",
    true,
-   "(408, 403)"
+   "(421, 403)"
   ],
   [
    "interface",
@@ -18204,7 +18204,7 @@
    "interface",
    "Suhar-Bold: the loop of sad is at least as tall as a tooth of beh less 10 units",
    true,
-   "(439, 409)"
+   "(452, 409)"
   ],
   [
    "interface",
@@ -18228,7 +18228,7 @@
    "interface",
    "Suhar-Italic: the loop of sad is at least as tall as a tooth of beh less 10 units",
    true,
-   "(408, 410)"
+   "(421, 410)"
   ],
   [
    "interface",
@@ -18252,7 +18252,7 @@
    "interface",
    "SuharCondensed-Regular: the loop of sad is at least as tall as a tooth of beh less 10 units",
    true,
-   "(408, 403)"
+   "(420, 403)"
   ],
   [
    "interface",
@@ -18291,40 +18291,166 @@
    "[('uni0652', 0, 364, 482), ('uni0645.fina', 620, 0, 0), ('uni064E', 0, 301, 458), ('uni0645.init', 534, 0, 0)]"
   ],
   [
+   "dots",
+   "Suhar-Regular: the Arabic dot is at least 134 units wide and the full stop at least 108",
+   true,
+   "(138, 110)"
+  ],
+  [
+   "dots",
+   "SuharCondensed-Regular: the Arabic dot is at least 120 units wide and the full stop at least 78",
+   true,
+   "(122, 80)"
+  ],
+  [
+   "dots",
+   "SuharMono-Regular: the Arabic dot is at least 126 units wide and the full stop at least 134",
+   true,
+   "(130, 138)"
+  ],
+  [
+   "dots",
+   "SuharNaskh-Regular: the Arabic dot is at least 126 units wide and the full stop at least 108",
+   true,
+   "(130, 110)"
+  ],
+  [
+   "dots",
+   "SuharSahafa-Regular: the Arabic dot is at least 115 units wide and the full stop at least 125",
+   true,
+   "(118, 128)"
+  ],
+  [
+   "dots",
+   "SuharSahafaHeadline-Regular: the Arabic dot is at least 105 units wide and the full stop at least 110",
+   true,
+   "(120, 130)"
+  ],
+  [
+   "dots",
+   "SuharMono-Regular: initial and medial meem sit on the baseline, inside the cell, lower than a tooth of beh",
+   true,
+   "((-5, 8, 605, 299), (-5, 8, 540, 299))"
+  ],
+  [
+   "dots",
+   "SuharMono-Bold: initial and medial meem sit on the baseline, inside the cell, lower than a tooth of beh",
+   true,
+   "((-10, 14, 610, 356), (-10, 14, 549, 356))"
+  ],
+  [
+   "dots",
+   "SuharMono-Italic: initial and medial meem sit on the baseline, inside the cell, lower than a tooth of beh",
+   true,
+   "((-5, 8, 605, 299), (-5, 8, 525.5413533834586, 299))"
+  ],
+  [
+   "dots",
+   "Suhar: the loop of sad is at least 415 units tall",
+   true,
+   "(-8, 12, 934, 421)"
+  ],
+  [
+   "expansion",
+   "Suhar[XPND,opsz,wght].ttf: at XPND 100 the space, n and beh are 6 to 22 per cent wider, the stroke weight is unchanged and a join still reaches both edges of the tatweel",
+   true,
+   "[1.16, 1.133, 1.144, 1.14]"
+  ],
+  [
+   "expansion",
+   "Suhar[XPND,opsz,wght].ttf: XPND runs 0 to 100 and is 0 by default",
+   true,
+   ""
+  ],
+  [
+   "expansion",
+   "Suhar-Italic[XPND,opsz,wght].ttf: at XPND 100 the space, n and beh are 6 to 22 per cent wider, the stroke weight is unchanged and a join still reaches both edges of the tatweel",
+   true,
+   "[1.16, 1.115, 1.133, 1.14]"
+  ],
+  [
+   "expansion",
+   "Suhar-Italic[XPND,opsz,wght].ttf: XPND runs 0 to 100 and is 0 by default",
+   true,
+   ""
+  ],
+  [
+   "expansion",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: at XPND 100 the space, n and beh are 6 to 22 per cent wider, the stroke weight is unchanged and a join still reaches both edges of the tatweel",
+   true,
+   "[1.158, 1.133, 1.147, 1.14]"
+  ],
+  [
+   "expansion",
+   "SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: XPND runs 0 to 100 and is 0 by default",
+   true,
+   ""
+  ],
+  [
+   "expansion",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: at XPND 100 the space, n and beh are 6 to 22 per cent wider, the stroke weight is unchanged and a join still reaches both edges of the tatweel",
+   true,
+   "[1.158, 1.127, 1.143, 1.139]"
+  ],
+  [
+   "expansion",
+   "SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: XPND runs 0 to 100 and is 0 by default",
+   true,
+   ""
+  ],
+  [
+   "expansion",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: at XPND 100 the space, n and beh are 6 to 22 per cent wider, the stroke weight is unchanged and a join still reaches both edges of the tatweel",
+   true,
+   "[1.16, 1.11, 1.134, 1.14]"
+  ],
+  [
+   "expansion",
+   "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf: XPND runs 0 to 100 and is 0 by default",
+   true,
+   ""
+  ],
+  [
+   "expansion",
+   "Suhar Condensed, Suhar Mono and Suhar Naskh Display have no expansion axis",
+   true,
+   ""
+  ],
+  [
    "word space",
    "Suhar-Black: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(296, 12, 254, 324, 326)"
+   "(297, 12, 254, 330, 325)"
   ],
   [
    "word space",
    "Suhar-BlackItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(288, 13, 259, 327, 320)"
+   "(288, 13, 258, 331, 319)"
   ],
   [
    "word space",
    "Suhar-Bold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(305, 12, 258, 334, 335)"
+   "(306, 12, 259, 344, 335)"
   ],
   [
    "word space",
    "Suhar-BoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(298, 12, 270, 329, 330)"
+   "(298, 12, 266, 330, 330)"
   ],
   [
    "word space",
    "Suhar-ExtraBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(301, 12, 256, 328, 330)"
+   "(301, 12, 256, 336, 331)"
   ],
   [
    "word space",
    "Suhar-ExtraBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(293, 12, 265, 327, 326)"
+   "(293, 13, 262, 331, 326)"
   ],
   [
    "word space",
@@ -18336,67 +18462,67 @@
    "word space",
    "Suhar-Light: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(324, 9, 287, 343, 351)"
+   "(324, 9, 284, 343, 351)"
   ],
   [
    "word space",
    "Suhar-LightItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(321, 8, 292, 340, 349)"
+   "(321, 8, 295, 340, 349)"
   ],
   [
    "word space",
    "Suhar-Medium: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(315, 10, 271, 338, 343)"
+   "(316, 11, 267, 338, 343)"
   ],
   [
    "word space",
    "Suhar-MediumItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(309, 10, 287, 334, 339)"
+   "(309, 10, 287, 334, 340)"
   ],
   [
    "word space",
    "Suhar-Regular: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(319, 9, 279, 340, 347)"
+   "(319, 10, 275, 340, 347)"
   ],
   [
    "word space",
    "Suhar-SemiBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(310, 11, 264, 334, 339)"
+   "(310, 12, 260, 340, 339)"
   ],
   [
    "word space",
    "Suhar-SemiBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(304, 11, 279, 331, 334)"
+   "(304, 11, 277, 331, 334)"
   ],
   [
    "word space",
    "SuharCondensed-Bold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(264, 11, 224, 286, 287)"
+   "(264, 11, 226, 292, 287)"
   ],
   [
    "word space",
    "SuharCondensed-BoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(257, 12, 228, 288, 283)"
+   "(257, 12, 228, 292, 283)"
   ],
   [
    "word space",
    "SuharCondensed-ExtraBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(261, 11, 222, 284, 284)"
+   "(261, 11, 224, 288, 284)"
   ],
   [
    "word space",
    "SuharCondensed-ExtraBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(253, 12, 226, 291, 280)"
+   "(253, 12, 225, 293, 280)"
   ],
   [
    "word space",
@@ -18408,7 +18534,7 @@
    "word space",
    "SuharCondensed-Light: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(280, 10, 237, 296, 301)"
+   "(280, 10, 235, 296, 301)"
   ],
   [
    "word space",
@@ -18420,37 +18546,37 @@
    "word space",
    "SuharCondensed-Medium: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(273, 11, 224, 292, 294)"
+   "(273, 11, 225, 292, 294)"
   ],
   [
    "word space",
    "SuharCondensed-MediumItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(267, 10, 235, 290, 290)"
+   "(267, 10, 235, 290, 291)"
   ],
   [
    "word space",
    "SuharCondensed-Regular: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(276, 10, 230, 294, 297)"
+   "(276, 11, 227, 294, 297)"
   ],
   [
    "word space",
    "SuharCondensed-SemiBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(269, 11, 225, 288, 291)"
+   "(269, 11, 226, 290, 291)"
   ],
   [
    "word space",
    "SuharCondensed-SemiBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(261, 11, 228, 286, 286)"
+   "(261, 11, 228, 288, 286)"
   ],
   [
    "word space",
    "SuharNaskh-Bold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(310, 9, 277, 330, 357)"
+   "(310, 10, 277, 330, 357)"
   ],
   [
    "word space",
@@ -18462,7 +18588,7 @@
    "word space",
    "SuharNaskh-ExtraBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(305, 9, 278, 325, 352)"
+   "(305, 9, 278, 325, 353)"
   ],
   [
    "word space",
@@ -18498,13 +18624,13 @@
    "word space",
    "SuharNaskh-MediumItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(308, 12, 284, 365, 361)"
+   "(308, 12, 284, 365, 362)"
   ],
   [
    "word space",
    "SuharNaskh-Regular: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(323, 10, 280, 348, 369)"
+   "(322, 11, 280, 348, 369)"
   ],
   [
    "word space",
@@ -18516,37 +18642,37 @@
    "word space",
    "SuharNaskh-SemiBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(301, 14, 259, 356, 356)"
+   "(300, 15, 259, 356, 356)"
   ],
   [
    "word space",
    "SuharNaskhCaption-Bold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(354, 10, 326, 377, 405)"
+   "(353, 10, 326, 377, 405)"
   ],
   [
    "word space",
    "SuharNaskhCaption-BoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(338, 14, 297, 390, 400)"
+   "(338, 15, 294, 390, 400)"
   ],
   [
    "word space",
    "SuharNaskhCaption-Italic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(361, 11, 344, 419, 414)"
+   "(360, 12, 332, 419, 414)"
   ],
   [
    "word space",
    "SuharNaskhCaption-Medium: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(362, 10, 323, 384, 413)"
+   "(362, 10, 323, 384, 412)"
   ],
   [
    "word space",
    "SuharNaskhCaption-MediumItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(353, 12, 319, 409, 409)"
+   "(352, 13, 317, 409, 409)"
   ],
   [
    "word space",
@@ -18558,19 +18684,19 @@
    "word space",
    "SuharNaskhCaption-SemiBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(358, 9, 325, 378, 409)"
+   "(358, 10, 325, 385, 409)"
   ],
   [
    "word space",
    "SuharNaskhCaption-SemiBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(345, 14, 305, 400, 405)"
+   "(345, 15, 305, 400, 405)"
   ],
   [
    "word space",
    "SuharNaskhDisplay-Bold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(310, 9, 277, 330, 357)"
+   "(310, 10, 277, 330, 357)"
   ],
   [
    "word space",
@@ -18582,55 +18708,55 @@
    "word space",
    "SuharNaskhDisplay-Regular: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(323, 10, 280, 348, 369)"
+   "(323, 11, 280, 348, 369)"
   ],
   [
    "word space",
    "SuharNaskhDisplay-SemiBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(314, 9, 278, 336, 361)"
+   "(314, 10, 278, 336, 361)"
   ],
   [
    "word space",
    "SuharSahafa-Bold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(307, 7, 281, 332, 335)"
+   "(307, 7, 279, 332, 335)"
   ],
   [
    "word space",
    "SuharSahafa-BoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(296, 9, 263, 325, 329)"
+   "(295, 10, 263, 325, 328)"
   ],
   [
    "word space",
    "SuharSahafa-ExtraBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(302, 7, 279, 328, 332)"
+   "(302, 8, 277, 328, 332)"
   ],
   [
    "word space",
    "SuharSahafa-ExtraBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(291, 9, 258, 319, 324)"
+   "(290, 10, 258, 319, 324)"
   ],
   [
    "word space",
    "SuharSahafa-Italic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(312, 9, 286, 345, 343)"
+   "(312, 9, 286, 345, 342)"
   ],
   [
    "word space",
    "SuharSahafa-Light: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(324, 9, 289, 358, 347)"
+   "(324, 9, 289, 358, 348)"
   ],
   [
    "word space",
    "SuharSahafa-LightItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(318, 8, 298, 356, 347)"
+   "(318, 8, 296, 356, 347)"
   ],
   [
    "word space",
@@ -18654,7 +18780,7 @@
    "word space",
    "SuharSahafa-SemiBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(311, 7, 286, 339, 338)"
+   "(311, 8, 284, 339, 338)"
   ],
   [
    "word space",
@@ -18666,31 +18792,31 @@
    "word space",
    "SuharSahafaCaption-Bold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(351, 8, 320, 376, 383)"
+   "(351, 9, 318, 376, 383)"
   ],
   [
    "word space",
    "SuharSahafaCaption-BoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(342, 11, 301, 371, 376)"
+   "(342, 12, 292, 374, 376)"
   ],
   [
    "word space",
    "SuharSahafaCaption-Italic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(358, 9, 330, 390, 390)"
+   "(359, 9, 330, 390, 390)"
   ],
   [
    "word space",
    "SuharSahafaCaption-Medium: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(360, 8, 331, 387, 389)"
+   "(360, 9, 328, 387, 389)"
   ],
   [
    "word space",
    "SuharSahafaCaption-MediumItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(353, 9, 324, 384, 385)"
+   "(353, 10, 320, 384, 385)"
   ],
   [
    "word space",
@@ -18702,13 +18828,13 @@
    "word space",
    "SuharSahafaCaption-SemiBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(356, 8, 325, 382, 386)"
+   "(356, 8, 322, 382, 386)"
   ],
   [
    "word space",
    "SuharSahafaCaption-SemiBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(347, 10, 313, 377, 381)"
+   "(347, 11, 304, 379, 381)"
   ],
   [
    "word space",
@@ -18720,31 +18846,31 @@
    "word space",
    "SuharSahafaHeadline-BlackItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(254, 12, 197, 284, 293)"
+   "(254, 13, 197, 284, 293)"
   ],
   [
    "word space",
    "SuharSahafaHeadline-Bold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(279, 10, 233, 306, 306)"
+   "(279, 10, 230, 306, 306)"
   ],
   [
    "word space",
    "SuharSahafaHeadline-BoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(264, 13, 210, 295, 301)"
+   "(264, 14, 206, 297, 301)"
   ],
   [
    "word space",
    "SuharSahafaHeadline-ExtraBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(275, 11, 228, 301, 303)"
+   "(275, 11, 227, 301, 303)"
   ],
   [
    "word space",
    "SuharSahafaHeadline-ExtraBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(258, 14, 199, 289, 297)"
+   "(258, 14, 199, 290, 297)"
   ],
   [
    "word space",
@@ -18762,19 +18888,19 @@
    "word space",
    "SuharSahafaHeadline-LightItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(290, 7, 269, 326, 317)"
+   "(289, 7, 267, 326, 317)"
   ],
   [
    "word space",
    "SuharSahafaHeadline-Medium: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(286, 10, 245, 316, 312)"
+   "(286, 10, 243, 316, 312)"
   ],
   [
    "word space",
    "SuharSahafaHeadline-MediumItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(275, 11, 225, 309, 309)"
+   "(274, 12, 225, 310, 308)"
   ],
   [
    "word space",
@@ -18786,19 +18912,19 @@
    "word space",
    "SuharSahafaHeadline-SemiBold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(282, 10, 238, 312, 309)"
+   "(282, 10, 236, 312, 309)"
   ],
   [
    "word space",
    "SuharSahafaHeadline-SemiBoldItalic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(269, 12, 214, 302, 304)"
+   "(269, 13, 214, 304, 305)"
   ],
   [
    "word space",
    "SuharTypewriter-Bold: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(310, 14, 252, 354, 341)"
+   "(310, 15, 250, 354, 340)"
   ],
   [
    "word space",
@@ -18810,13 +18936,13 @@
    "word space",
    "SuharTypewriter-Italic: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(321, 14, 269, 370, 345)"
+   "(321, 14, 270, 370, 345)"
   ],
   [
    "word space",
    "SuharTypewriter-Regular: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap",
    true,
-   "(326, 13, 270, 370, 352)"
+   "(326, 13, 268, 370, 352)"
   ],
   [
    "word space",
@@ -18968,61 +19094,61 @@
    "file": "otf/Suhar-Black.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 569
+   "size_kb": 571
   },
   {
    "file": "otf/Suhar-BlackItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 551
+   "size_kb": 553
   },
   {
    "file": "otf/Suhar-Bold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 567
+   "size_kb": 565
   },
   {
    "file": "otf/Suhar-BoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 554
+   "size_kb": 557
   },
   {
    "file": "otf/Suhar-ExtraBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 570
+   "size_kb": 568
   },
   {
    "file": "otf/Suhar-ExtraBoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 554
+   "size_kb": 555
   },
   {
    "file": "otf/Suhar-Italic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 538
+   "size_kb": 537
   },
   {
    "file": "otf/Suhar-Light.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 545
+   "size_kb": 544
   },
   {
    "file": "otf/Suhar-LightItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 544
+   "size_kb": 543
   },
   {
    "file": "otf/Suhar-Medium.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 556
+   "size_kb": 558
   },
   {
    "file": "otf/Suhar-MediumItalic.otf",
@@ -19034,37 +19160,37 @@
    "file": "otf/Suhar-Regular.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 543
+   "size_kb": 544
   },
   {
    "file": "otf/Suhar-SemiBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 571
+   "size_kb": 570
   },
   {
    "file": "otf/Suhar-SemiBoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 552
+   "size_kb": 555
   },
   {
    "file": "otf/SuharCondensed-Bold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 541
+   "size_kb": 542
   },
   {
    "file": "otf/SuharCondensed-BoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 532
+   "size_kb": 531
   },
   {
    "file": "otf/SuharCondensed-ExtraBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 549
+   "size_kb": 547
   },
   {
    "file": "otf/SuharCondensed-ExtraBoldItalic.otf",
@@ -19076,7 +19202,7 @@
    "file": "otf/SuharCondensed-Italic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 518
+   "size_kb": 521
   },
   {
    "file": "otf/SuharCondensed-Light.otf",
@@ -19088,31 +19214,31 @@
    "file": "otf/SuharCondensed-LightItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 522
+   "size_kb": 519
   },
   {
    "file": "otf/SuharCondensed-Medium.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 529
+   "size_kb": 532
   },
   {
    "file": "otf/SuharCondensed-MediumItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 524
+   "size_kb": 525
   },
   {
    "file": "otf/SuharCondensed-Regular.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 523
+   "size_kb": 524
   },
   {
    "file": "otf/SuharCondensed-SemiBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 542
+   "size_kb": 537
   },
   {
    "file": "otf/SuharCondensed-SemiBoldItalic.otf",
@@ -19124,19 +19250,19 @@
    "file": "otf/SuharMono-Bold.otf",
    "glyphs": 3037,
    "codepoints": 2469,
-   "size_kb": 440
+   "size_kb": 442
   },
   {
    "file": "otf/SuharMono-BoldItalic.otf",
    "glyphs": 3037,
    "codepoints": 2469,
-   "size_kb": 434
+   "size_kb": 435
   },
   {
    "file": "otf/SuharMono-ExtraBold.otf",
    "glyphs": 3037,
    "codepoints": 2469,
-   "size_kb": 441
+   "size_kb": 442
   },
   {
    "file": "otf/SuharMono-ExtraBoldItalic.otf",
@@ -19148,7 +19274,7 @@
    "file": "otf/SuharMono-Italic.otf",
    "glyphs": 3037,
    "codepoints": 2469,
-   "size_kb": 426
+   "size_kb": 427
   },
   {
    "file": "otf/SuharMono-Light.otf",
@@ -19166,13 +19292,13 @@
    "file": "otf/SuharMono-Medium.otf",
    "glyphs": 3037,
    "codepoints": 2469,
-   "size_kb": 426
+   "size_kb": 428
   },
   {
    "file": "otf/SuharMono-MediumItalic.otf",
    "glyphs": 3037,
    "codepoints": 2469,
-   "size_kb": 426
+   "size_kb": 427
   },
   {
    "file": "otf/SuharMono-Regular.otf",
@@ -19184,7 +19310,7 @@
    "file": "otf/SuharMono-SemiBold.otf",
    "glyphs": 3037,
    "codepoints": 2469,
-   "size_kb": 436
+   "size_kb": 437
   },
   {
    "file": "otf/SuharMono-SemiBoldItalic.otf",
@@ -19196,31 +19322,31 @@
    "file": "otf/SuharNaskh-Bold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 565
+   "size_kb": 569
   },
   {
    "file": "otf/SuharNaskh-BoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 552
+   "size_kb": 556
   },
   {
    "file": "otf/SuharNaskh-ExtraBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 568
+   "size_kb": 569
   },
   {
    "file": "otf/SuharNaskh-ExtraBoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 551
+   "size_kb": 555
   },
   {
    "file": "otf/SuharNaskh-Italic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 540
+   "size_kb": 543
   },
   {
    "file": "otf/SuharNaskh-Light.otf",
@@ -19232,61 +19358,61 @@
    "file": "otf/SuharNaskh-LightItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 536
+   "size_kb": 539
   },
   {
    "file": "otf/SuharNaskh-Medium.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 554
+   "size_kb": 559
   },
   {
    "file": "otf/SuharNaskh-MediumItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 543
+   "size_kb": 547
   },
   {
    "file": "otf/SuharNaskh-Regular.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 542
+   "size_kb": 545
   },
   {
    "file": "otf/SuharNaskh-SemiBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 564
+   "size_kb": 569
   },
   {
    "file": "otf/SuharNaskh-SemiBoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 551
+   "size_kb": 552
   },
   {
    "file": "otf/SuharNaskhCaption-Bold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 595
+   "size_kb": 602
   },
   {
    "file": "otf/SuharNaskhCaption-BoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 583
+   "size_kb": 584
   },
   {
    "file": "otf/SuharNaskhCaption-Italic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 553
+   "size_kb": 556
   },
   {
    "file": "otf/SuharNaskhCaption-Medium.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 580
+   "size_kb": 585
   },
   {
    "file": "otf/SuharNaskhCaption-MediumItalic.otf",
@@ -19298,127 +19424,127 @@
    "file": "otf/SuharNaskhCaption-Regular.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 561
+   "size_kb": 563
   },
   {
    "file": "otf/SuharNaskhCaption-SemiBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 592
+   "size_kb": 595
   },
   {
    "file": "otf/SuharNaskhCaption-SemiBoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 574
+   "size_kb": 578
   },
   {
    "file": "otf/SuharNaskhDisplay-Bold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 572
+   "size_kb": 574
   },
   {
    "file": "otf/SuharNaskhDisplay-Medium.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 560
+   "size_kb": 565
   },
   {
    "file": "otf/SuharNaskhDisplay-Regular.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 548
+   "size_kb": 549
   },
   {
    "file": "otf/SuharNaskhDisplay-SemiBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 570
+   "size_kb": 576
   },
   {
    "file": "otf/SuharNerd-Black.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3297
+   "size_kb": 3299
   },
   {
    "file": "otf/SuharNerd-BlackItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3279
+   "size_kb": 3281
   },
   {
    "file": "otf/SuharNerd-Bold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3294
+   "size_kb": 3292
   },
   {
    "file": "otf/SuharNerd-BoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3282
+   "size_kb": 3285
   },
   {
    "file": "otf/SuharNerd-ExtraBold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3298
+   "size_kb": 3295
   },
   {
    "file": "otf/SuharNerd-ExtraBoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3282
+   "size_kb": 3283
   },
   {
    "file": "otf/SuharNerd-Italic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3265
+   "size_kb": 3264
   },
   {
    "file": "otf/SuharNerd-Light.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3272
+   "size_kb": 3271
   },
   {
    "file": "otf/SuharNerd-LightItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3272
+   "size_kb": 3270
   },
   {
    "file": "otf/SuharNerd-Medium.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3283
+   "size_kb": 3285
   },
   {
    "file": "otf/SuharNerd-MediumItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3268
+   "size_kb": 3269
   },
   {
    "file": "otf/SuharNerd-Regular.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3271
+   "size_kb": 3272
   },
   {
    "file": "otf/SuharNerd-SemiBold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3299
+   "size_kb": 3297
   },
   {
    "file": "otf/SuharNerd-SemiBoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3280
+   "size_kb": 3283
   },
   {
    "file": "otf/SuharNerdCondensed-Bold.otf",
@@ -19430,13 +19556,13 @@
    "file": "otf/SuharNerdCondensed-BoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3260
+   "size_kb": 3258
   },
   {
    "file": "otf/SuharNerdCondensed-ExtraBold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3276
+   "size_kb": 3275
   },
   {
    "file": "otf/SuharNerdCondensed-ExtraBoldItalic.otf",
@@ -19448,43 +19574,43 @@
    "file": "otf/SuharNerdCondensed-Italic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3246
+   "size_kb": 3248
   },
   {
    "file": "otf/SuharNerdCondensed-Light.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3254
+   "size_kb": 3253
   },
   {
    "file": "otf/SuharNerdCondensed-LightItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3250
+   "size_kb": 3247
   },
   {
    "file": "otf/SuharNerdCondensed-Medium.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3256
+   "size_kb": 3260
   },
   {
    "file": "otf/SuharNerdCondensed-MediumItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3251
+   "size_kb": 3253
   },
   {
    "file": "otf/SuharNerdCondensed-Regular.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3250
+   "size_kb": 3251
   },
   {
    "file": "otf/SuharNerdCondensed-SemiBold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3270
+   "size_kb": 3264
   },
   {
    "file": "otf/SuharNerdCondensed-SemiBoldItalic.otf",
@@ -19496,19 +19622,19 @@
    "file": "otf/SuharNerdMono-Bold.otf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 3193
+   "size_kb": 3195
   },
   {
    "file": "otf/SuharNerdMono-BoldItalic.otf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 3187
+   "size_kb": 3188
   },
   {
    "file": "otf/SuharNerdMono-ExtraBold.otf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 3193
+   "size_kb": 3194
   },
   {
    "file": "otf/SuharNerdMono-ExtraBoldItalic.otf",
@@ -19520,7 +19646,7 @@
    "file": "otf/SuharNerdMono-Italic.otf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 3179
+   "size_kb": 3180
   },
   {
    "file": "otf/SuharNerdMono-Light.otf",
@@ -19538,13 +19664,13 @@
    "file": "otf/SuharNerdMono-Medium.otf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 3179
+   "size_kb": 3181
   },
   {
    "file": "otf/SuharNerdMono-MediumItalic.otf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 3179
+   "size_kb": 3180
   },
   {
    "file": "otf/SuharNerdMono-Regular.otf",
@@ -19556,7 +19682,7 @@
    "file": "otf/SuharNerdMono-SemiBold.otf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 3188
+   "size_kb": 3189
   },
   {
    "file": "otf/SuharNerdMono-SemiBoldItalic.otf",
@@ -19568,13 +19694,13 @@
    "file": "otf/SuharNerdSahafa-Bold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3341
+   "size_kb": 3342
   },
   {
    "file": "otf/SuharNerdSahafa-BoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3337
+   "size_kb": 3338
   },
   {
    "file": "otf/SuharNerdSahafa-ExtraBold.otf",
@@ -19586,19 +19712,19 @@
    "file": "otf/SuharNerdSahafa-ExtraBoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3341
+   "size_kb": 3342
   },
   {
    "file": "otf/SuharNerdSahafa-Italic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3330
+   "size_kb": 3332
   },
   {
    "file": "otf/SuharNerdSahafa-Light.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3316
+   "size_kb": 3318
   },
   {
    "file": "otf/SuharNerdSahafa-LightItalic.otf",
@@ -19610,31 +19736,31 @@
    "file": "otf/SuharNerdSahafa-Medium.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3327
+   "size_kb": 3328
   },
   {
    "file": "otf/SuharNerdSahafa-MediumItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3336
+   "size_kb": 3337
   },
   {
    "file": "otf/SuharNerdSahafa-Regular.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3320
+   "size_kb": 3321
   },
   {
    "file": "otf/SuharNerdSahafa-SemiBold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3335
+   "size_kb": 3336
   },
   {
    "file": "otf/SuharNerdSahafa-SemiBoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3338
+   "size_kb": 3336
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-Black.otf",
@@ -19646,31 +19772,31 @@
    "file": "otf/SuharNerdSahafaHeadline-BlackItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3374
+   "size_kb": 3375
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-Bold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3370
+   "size_kb": 3372
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-BoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3369
+   "size_kb": 3370
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-ExtraBold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3380
+   "size_kb": 3378
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-ExtraBoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3378
+   "size_kb": 3376
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-Italic.otf",
@@ -19682,61 +19808,61 @@
    "file": "otf/SuharNerdSahafaHeadline-Light.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3343
+   "size_kb": 3346
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-LightItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3351
+   "size_kb": 3352
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-Medium.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3366
+   "size_kb": 3369
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-MediumItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3373
+   "size_kb": 3370
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-Regular.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3354
+   "size_kb": 3356
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-SemiBold.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3377
+   "size_kb": 3378
   },
   {
    "file": "otf/SuharNerdSahafaHeadline-SemiBoldItalic.otf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 3371
+   "size_kb": 3372
   },
   {
    "file": "otf/SuharSahafa-Bold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 613
+   "size_kb": 615
   },
   {
    "file": "otf/SuharSahafa-BoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 609
+   "size_kb": 610
   },
   {
    "file": "otf/SuharSahafa-ExtraBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 618
+   "size_kb": 619
   },
   {
    "file": "otf/SuharSahafa-ExtraBoldItalic.otf",
@@ -19748,13 +19874,13 @@
    "file": "otf/SuharSahafa-Italic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 603
+   "size_kb": 605
   },
   {
    "file": "otf/SuharSahafa-Light.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 589
+   "size_kb": 591
   },
   {
    "file": "otf/SuharSahafa-LightItalic.otf",
@@ -19766,7 +19892,7 @@
    "file": "otf/SuharSahafa-Medium.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 599
+   "size_kb": 601
   },
   {
    "file": "otf/SuharSahafa-MediumItalic.otf",
@@ -19778,61 +19904,61 @@
    "file": "otf/SuharSahafa-Regular.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 592
+   "size_kb": 593
   },
   {
    "file": "otf/SuharSahafa-SemiBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 608
+   "size_kb": 609
   },
   {
    "file": "otf/SuharSahafa-SemiBoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 611
+   "size_kb": 609
   },
   {
    "file": "otf/SuharSahafaCaption-Bold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 650
+   "size_kb": 651
   },
   {
    "file": "otf/SuharSahafaCaption-BoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 638
+   "size_kb": 640
   },
   {
    "file": "otf/SuharSahafaCaption-Italic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 621
+   "size_kb": 619
   },
   {
    "file": "otf/SuharSahafaCaption-Medium.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 621
+   "size_kb": 622
   },
   {
    "file": "otf/SuharSahafaCaption-MediumItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 625
+   "size_kb": 622
   },
   {
    "file": "otf/SuharSahafaCaption-Regular.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 610
+   "size_kb": 612
   },
   {
    "file": "otf/SuharSahafaCaption-SemiBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 634
+   "size_kb": 636
   },
   {
    "file": "otf/SuharSahafaCaption-SemiBoldItalic.otf",
@@ -19850,31 +19976,31 @@
    "file": "otf/SuharSahafaHeadline-BlackItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 646
+   "size_kb": 648
   },
   {
    "file": "otf/SuharSahafaHeadline-Bold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 643
+   "size_kb": 644
   },
   {
    "file": "otf/SuharSahafaHeadline-BoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 642
+   "size_kb": 643
   },
   {
    "file": "otf/SuharSahafaHeadline-ExtraBold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 653
+   "size_kb": 651
   },
   {
    "file": "otf/SuharSahafaHeadline-ExtraBoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 651
+   "size_kb": 649
   },
   {
    "file": "otf/SuharSahafaHeadline-Italic.otf",
@@ -19886,31 +20012,31 @@
    "file": "otf/SuharSahafaHeadline-Light.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 616
+   "size_kb": 619
   },
   {
    "file": "otf/SuharSahafaHeadline-LightItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 623
+   "size_kb": 625
   },
   {
    "file": "otf/SuharSahafaHeadline-Medium.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 639
+   "size_kb": 641
   },
   {
    "file": "otf/SuharSahafaHeadline-MediumItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 646
+   "size_kb": 642
   },
   {
    "file": "otf/SuharSahafaHeadline-Regular.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 627
+   "size_kb": 628
   },
   {
    "file": "otf/SuharSahafaHeadline-SemiBold.otf",
@@ -19922,31 +20048,31 @@
    "file": "otf/SuharSahafaHeadline-SemiBoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 644
+   "size_kb": 645
   },
   {
    "file": "otf/SuharTypewriter-Bold.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 666
+   "size_kb": 668
   },
   {
    "file": "otf/SuharTypewriter-BoldItalic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 661
+   "size_kb": 659
   },
   {
    "file": "otf/SuharTypewriter-Italic.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 639
+   "size_kb": 640
   },
   {
    "file": "otf/SuharTypewriter-Regular.otf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 629
+   "size_kb": 628
   },
   {
    "file": "ttf/Suhar-Black.ttf",
@@ -19966,84 +20092,84 @@
    "file": "ttf/Suhar-Bold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 533,
+   "size_kb": 530,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-BoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 537,
+   "size_kb": 538,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-ExtraBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 536,
+   "size_kb": 535,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-ExtraBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 526,
+   "size_kb": 527,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-Italic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 512,
+   "size_kb": 510,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-Light.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 511,
+   "size_kb": 510,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-LightItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 514,
+   "size_kb": 512,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-Medium.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 523,
+   "size_kb": 525,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-MediumItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 516,
+   "size_kb": 518,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-Regular.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 514,
+   "size_kb": 515,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-SemiBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 538,
+   "size_kb": 535,
    "hinted": true
   },
   {
    "file": "ttf/Suhar-SemiBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 523,
+   "size_kb": 525,
    "hinted": true
   },
   {
@@ -20057,49 +20183,49 @@
    "file": "ttf/SuharCondensed-BoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 516,
+   "size_kb": 513,
    "hinted": true
   },
   {
    "file": "ttf/SuharCondensed-ExtraBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 513,
+   "size_kb": 511,
    "hinted": true
   },
   {
    "file": "ttf/SuharCondensed-ExtraBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 512,
+   "size_kb": 510,
    "hinted": true
   },
   {
    "file": "ttf/SuharCondensed-Italic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 496,
+   "size_kb": 498,
    "hinted": true
   },
   {
    "file": "ttf/SuharCondensed-Light.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 494,
+   "size_kb": 493,
    "hinted": true
   },
   {
    "file": "ttf/SuharCondensed-LightItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 495,
+   "size_kb": 491,
    "hinted": true
   },
   {
    "file": "ttf/SuharCondensed-Medium.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 505,
+   "size_kb": 506,
    "hinted": true
   },
   {
@@ -20113,14 +20239,14 @@
    "file": "ttf/SuharCondensed-Regular.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 496,
+   "size_kb": 498,
    "hinted": true
   },
   {
    "file": "ttf/SuharCondensed-SemiBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 510,
+   "size_kb": 504,
    "hinted": true
   },
   {
@@ -20155,7 +20281,7 @@
    "file": "ttf/SuharMono-ExtraBoldItalic.ttf",
    "glyphs": 3037,
    "codepoints": 2469,
-   "size_kb": 409,
+   "size_kb": 410,
    "hinted": true
   },
   {
@@ -20218,35 +20344,35 @@
    "file": "ttf/SuharNaskh-Bold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 540,
+   "size_kb": 542,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskh-BoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 530,
+   "size_kb": 532,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskh-ExtraBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 541,
+   "size_kb": 542,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskh-ExtraBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 528,
+   "size_kb": 532,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskh-Italic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 530,
+   "size_kb": 531,
    "hinted": true
   },
   {
@@ -20260,98 +20386,98 @@
    "file": "ttf/SuharNaskh-LightItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 521,
+   "size_kb": 523,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskh-Medium.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 534,
+   "size_kb": 538,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskh-MediumItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 526,
+   "size_kb": 530,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskh-Regular.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 529,
+   "size_kb": 531,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskh-SemiBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 543,
+   "size_kb": 547,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskh-SemiBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 535,
+   "size_kb": 536,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhCaption-Bold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 569,
+   "size_kb": 573,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhCaption-BoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 559,
+   "size_kb": 558,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhCaption-Italic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 541,
+   "size_kb": 544,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhCaption-Medium.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 561,
+   "size_kb": 565,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhCaption-MediumItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 552,
+   "size_kb": 551,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhCaption-Regular.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 545,
+   "size_kb": 547,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhCaption-SemiBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 564,
+   "size_kb": 566,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhCaption-SemiBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 550,
+   "size_kb": 552,
    "hinted": true
   },
   {
@@ -20365,21 +20491,21 @@
    "file": "ttf/SuharNaskhDisplay-Medium.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 591,
+   "size_kb": 595,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhDisplay-Regular.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 588,
+   "size_kb": 589,
    "hinted": true
   },
   {
    "file": "ttf/SuharNaskhDisplay-SemiBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 570,
+   "size_kb": 574,
    "hinted": true
   },
   {
@@ -20393,28 +20519,28 @@
    "file": "ttf/SuharNerd-BlackItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2783,
+   "size_kb": 2784,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-Bold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2786,
+   "size_kb": 2783,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-BoldItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2790,
+   "size_kb": 2791,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-ExtraBold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2789,
+   "size_kb": 2788,
    "hinted": true
   },
   {
@@ -20428,56 +20554,56 @@
    "file": "ttf/SuharNerd-Italic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2765,
+   "size_kb": 2763,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-Light.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2764,
+   "size_kb": 2763,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-LightItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2767,
+   "size_kb": 2765,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-Medium.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2776,
+   "size_kb": 2778,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-MediumItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2769,
+   "size_kb": 2771,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-Regular.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2767,
+   "size_kb": 2768,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-SemiBold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2791,
+   "size_kb": 2788,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerd-SemiBoldItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2776,
+   "size_kb": 2778,
    "hinted": true
   },
   {
@@ -20491,49 +20617,49 @@
    "file": "ttf/SuharNerdCondensed-BoldItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2769,
+   "size_kb": 2766,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdCondensed-ExtraBold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2766,
+   "size_kb": 2764,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdCondensed-ExtraBoldItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2765,
+   "size_kb": 2763,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdCondensed-Italic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2749,
+   "size_kb": 2751,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdCondensed-Light.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2747,
+   "size_kb": 2746,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdCondensed-LightItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2748,
+   "size_kb": 2744,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdCondensed-Medium.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2758,
+   "size_kb": 2759,
    "hinted": true
   },
   {
@@ -20547,14 +20673,14 @@
    "file": "ttf/SuharNerdCondensed-Regular.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2750,
+   "size_kb": 2751,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdCondensed-SemiBold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2763,
+   "size_kb": 2757,
    "hinted": true
   },
   {
@@ -20568,7 +20694,7 @@
    "file": "ttf/SuharNerdMono-Bold.ttf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 2699,
+   "size_kb": 2700,
    "hinted": true
   },
   {
@@ -20589,7 +20715,7 @@
    "file": "ttf/SuharNerdMono-ExtraBoldItalic.ttf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 2706,
+   "size_kb": 2707,
    "hinted": true
   },
   {
@@ -20617,7 +20743,7 @@
    "file": "ttf/SuharNerdMono-Medium.ttf",
    "glyphs": 13632,
    "codepoints": 13064,
-   "size_kb": 2691,
+   "size_kb": 2692,
    "hinted": true
   },
   {
@@ -20652,28 +20778,28 @@
    "file": "ttf/SuharNerdSahafa-Bold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2811,
+   "size_kb": 2813,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafa-BoldItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2804,
+   "size_kb": 2806,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafa-ExtraBold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2816,
+   "size_kb": 2817,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafa-ExtraBoldItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2809,
+   "size_kb": 2810,
    "hinted": true
   },
   {
@@ -20687,21 +20813,21 @@
    "file": "ttf/SuharNerdSahafa-Light.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2789,
+   "size_kb": 2791,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafa-LightItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2798,
+   "size_kb": 2797,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafa-Medium.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2794,
+   "size_kb": 2796,
    "hinted": true
   },
   {
@@ -20722,14 +20848,14 @@
    "file": "ttf/SuharNerdSahafa-SemiBold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2802,
+   "size_kb": 2803,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafa-SemiBoldItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2801,
+   "size_kb": 2799,
    "hinted": true
   },
   {
@@ -20750,7 +20876,7 @@
    "file": "ttf/SuharNerdSahafaHeadline-Bold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2838,
+   "size_kb": 2839,
    "hinted": true
   },
   {
@@ -20764,49 +20890,49 @@
    "file": "ttf/SuharNerdSahafaHeadline-ExtraBold.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2850,
+   "size_kb": 2849,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafaHeadline-ExtraBoldItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2864,
+   "size_kb": 2862,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafaHeadline-Italic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2835,
+   "size_kb": 2834,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafaHeadline-Light.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2823,
+   "size_kb": 2825,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafaHeadline-LightItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2823,
+   "size_kb": 2825,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafaHeadline-Medium.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2833,
+   "size_kb": 2834,
    "hinted": true
   },
   {
    "file": "ttf/SuharNerdSahafaHeadline-MediumItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2845,
+   "size_kb": 2841,
    "hinted": true
   },
   {
@@ -20827,35 +20953,35 @@
    "file": "ttf/SuharNerdSahafaHeadline-SemiBoldItalic.ttf",
    "glyphs": 13616,
    "codepoints": 13064,
-   "size_kb": 2840,
+   "size_kb": 2841,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafa-Bold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 558,
+   "size_kb": 560,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafa-BoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 551,
+   "size_kb": 552,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafa-ExtraBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 563,
+   "size_kb": 564,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafa-ExtraBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 556,
+   "size_kb": 557,
    "hinted": true
   },
   {
@@ -20869,28 +20995,28 @@
    "file": "ttf/SuharSahafa-Light.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 536,
+   "size_kb": 538,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafa-LightItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 545,
+   "size_kb": 544,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafa-Medium.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 541,
+   "size_kb": 542,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafa-MediumItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 547,
+   "size_kb": 548,
    "hinted": true
   },
   {
@@ -20904,14 +21030,14 @@
    "file": "ttf/SuharSahafa-SemiBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 549,
+   "size_kb": 550,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafa-SemiBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 548,
+   "size_kb": 546,
    "hinted": true
   },
   {
@@ -20925,14 +21051,14 @@
    "file": "ttf/SuharSahafaCaption-BoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 572,
+   "size_kb": 574,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaCaption-Italic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 560,
+   "size_kb": 558,
    "hinted": true
   },
   {
@@ -20946,14 +21072,14 @@
    "file": "ttf/SuharSahafaCaption-MediumItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 562,
+   "size_kb": 559,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaCaption-Regular.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 553,
+   "size_kb": 554,
    "hinted": true
   },
   {
@@ -20967,7 +21093,7 @@
    "file": "ttf/SuharSahafaCaption-SemiBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 572,
+   "size_kb": 570,
    "hinted": true
   },
   {
@@ -20988,63 +21114,63 @@
    "file": "ttf/SuharSahafaHeadline-Bold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 585,
+   "size_kb": 586,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaHeadline-BoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 594,
+   "size_kb": 593,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaHeadline-ExtraBold.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 597,
+   "size_kb": 596,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaHeadline-ExtraBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 611,
+   "size_kb": 609,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaHeadline-Italic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 582,
+   "size_kb": 581,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaHeadline-Light.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 570,
+   "size_kb": 572,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaHeadline-LightItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 570,
+   "size_kb": 572,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaHeadline-Medium.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 580,
+   "size_kb": 581,
    "hinted": true
   },
   {
    "file": "ttf/SuharSahafaHeadline-MediumItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 592,
+   "size_kb": 588,
    "hinted": true
   },
   {
@@ -21065,7 +21191,7 @@
    "file": "ttf/SuharSahafaHeadline-SemiBoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 587,
+   "size_kb": 588,
    "hinted": true
   },
   {
@@ -21079,40 +21205,40 @@
    "file": "ttf/SuharTypewriter-BoldItalic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 596,
+   "size_kb": 594,
    "hinted": true
   },
   {
    "file": "ttf/SuharTypewriter-Italic.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 575,
+   "size_kb": 576,
    "hinted": true
   },
   {
    "file": "ttf/SuharTypewriter-Regular.ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 584,
+   "size_kb": 582,
    "hinted": true
   },
   {
-   "file": "variable/Suhar-Italic[opsz,wght].ttf",
+   "file": "variable/Suhar-Italic[XPND,opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 1264
+   "size_kb": 1477
   },
   {
    "file": "variable/SuharCondensed-Italic[opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 1226
+   "size_kb": 1229
   },
   {
    "file": "variable/SuharCondensed[opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 1204
+   "size_kb": 1206
   },
   {
    "file": "variable/SuharMono-Italic[wght].ttf",
@@ -21124,55 +21250,55 @@
    "file": "variable/SuharMono[wght].ttf",
    "glyphs": 3037,
    "codepoints": 2469,
-   "size_kb": 443
+   "size_kb": 444
   },
   {
-   "file": "variable/SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "file": "variable/SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 2025
+   "size_kb": 2249
   },
   {
    "file": "variable/SuharNaskhDisplay[wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 689
+   "size_kb": 690
   },
   {
-   "file": "variable/SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "file": "variable/SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 1994
+   "size_kb": 2225
   },
   {
-   "file": "variable/SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "file": "variable/SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 2351
+   "size_kb": 2586
   },
   {
-   "file": "variable/SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "file": "variable/SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 2349
+   "size_kb": 2581
   },
   {
-   "file": "variable/SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "file": "variable/SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 2300
+   "size_kb": 2533
   },
   {
-   "file": "variable/SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "file": "variable/SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 2276
+   "size_kb": 2507
   },
   {
-   "file": "variable/Suhar[opsz,wght].ttf",
+   "file": "variable/Suhar[XPND,opsz,wght].ttf",
    "glyphs": 3021,
    "codepoints": 2469,
-   "size_kb": 1234
+   "size_kb": 1442
   }
  ],
  "coverage": {

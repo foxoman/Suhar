@@ -280,3 +280,14 @@ page.
   set to 26 units so that the Arabic word gap stays where it was.
 - `latmap`: lower-case heights between the x-height and the cap height are stretched so that 700 becomes 730; the
   dots of i and j stay; an accent on a tall letter is anchored at the new top.
+
+## Larger dots and the expansion axis (2.10)
+
+- Dots: `q` is `ra * lerp(1.12, 0.95, t)` in the Naskh families (was 1.02 to 0.86), `ra * lerp(1.13, 0.95, t)` in
+  Sahafa, multiplied by 1.18 in `screen_tuning` (was 1.08) and by 1.12 in Suhar Mono. The Latin dot `dt` is
+  `a * 1.25` (was 1.16).
+- `build.expand(st, e)` multiplies `arx` by `1 + 0.14 e`, `xs` by `1 + 0.10 e`, `sbs` by `1 + 0.30 e` and the space
+  by `1 + 0.16 e`. `vf_masters` adds two masters (Regular and Bold at `e = 1`) for the families in `XPND_FAMS`.
+  A master is now `(weight, opsz, opsz value, grade, tatweel, contrast, expansion)`.
+- `build.meem_on_baseline(k, h, hm)` gives the `altspec` for meem; Suhar uses loops of 225 and 205, Suhar Mono 172.
+  `altspec` now applies to one-cell Mono glyphs too.
