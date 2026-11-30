@@ -1,726 +1,1484 @@
 {
- "source": "inspected from the files in dist/ by tools/inspect_build.py",
  "static": [
-  {
-   "name": "Suhar-Black",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "Suhar-BlackItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "Suhar-Bold",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "Suhar-BoldItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "Suhar-ExtraBold",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "Suhar-ExtraBoldItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "Suhar-Italic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
   {
    "name": "Suhar-Light",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-Light.ttf",
+    "../dist/otf/Suhar-Light.otf",
+    "../dist/ttf/SuharNerd-Light.ttf",
+    "../dist/otf/SuharNerd-Light.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 47.5
   },
   {
    "name": "Suhar-LightItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-LightItalic.ttf",
+    "../dist/otf/Suhar-LightItalic.otf",
+    "../dist/ttf/SuharNerd-LightItalic.ttf",
+    "../dist/otf/SuharNerd-LightItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "Suhar-Medium",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "Suhar-MediumItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 48.2
   },
   {
    "name": "Suhar-Regular",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-Regular.ttf",
+    "../dist/otf/Suhar-Regular.otf",
+    "../dist/ttf/SuharNerd-Regular.ttf",
+    "../dist/otf/SuharNerd-Regular.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 46.4
+  },
+  {
+   "name": "Suhar-Italic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-Italic.ttf",
+    "../dist/otf/Suhar-Italic.otf",
+    "../dist/ttf/SuharNerd-Italic.ttf",
+    "../dist/otf/SuharNerd-Italic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 46.8
+  },
+  {
+   "name": "Suhar-Medium",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-Medium.ttf",
+    "../dist/otf/Suhar-Medium.otf",
+    "../dist/ttf/SuharNerd-Medium.ttf",
+    "../dist/otf/SuharNerd-Medium.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 46.7
+  },
+  {
+   "name": "Suhar-MediumItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-MediumItalic.ttf",
+    "../dist/otf/Suhar-MediumItalic.otf",
+    "../dist/ttf/SuharNerd-MediumItalic.ttf",
+    "../dist/otf/SuharNerd-MediumItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 47.3
   },
   {
    "name": "Suhar-SemiBold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-SemiBold.ttf",
+    "../dist/otf/Suhar-SemiBold.otf",
+    "../dist/ttf/SuharNerd-SemiBold.ttf",
+    "../dist/otf/SuharNerd-SemiBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 46.1
   },
   {
    "name": "Suhar-SemiBoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-SemiBoldItalic.ttf",
+    "../dist/otf/Suhar-SemiBoldItalic.otf",
+    "../dist/ttf/SuharNerd-SemiBoldItalic.ttf",
+    "../dist/otf/SuharNerd-SemiBoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 46.7
   },
   {
-   "name": "SuharCondensed-Bold",
+   "name": "Suhar-Bold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-Bold.ttf",
+    "../dist/otf/Suhar-Bold.otf",
+    "../dist/ttf/SuharNerd-Bold.ttf",
+    "../dist/otf/SuharNerd-Bold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 46.7
   },
   {
-   "name": "SuharCondensed-BoldItalic",
+   "name": "Suhar-BoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-BoldItalic.ttf",
+    "../dist/otf/Suhar-BoldItalic.otf",
+    "../dist/ttf/SuharNerd-BoldItalic.ttf",
+    "../dist/otf/SuharNerd-BoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 47.7
   },
   {
-   "name": "SuharCondensed-ExtraBold",
+   "name": "Suhar-ExtraBold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-ExtraBold.ttf",
+    "../dist/otf/Suhar-ExtraBold.otf",
+    "../dist/ttf/SuharNerd-ExtraBold.ttf",
+    "../dist/otf/SuharNerd-ExtraBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 47.4
   },
   {
-   "name": "SuharCondensed-ExtraBoldItalic",
+   "name": "Suhar-ExtraBoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-ExtraBoldItalic.ttf",
+    "../dist/otf/Suhar-ExtraBoldItalic.otf",
+    "../dist/ttf/SuharNerd-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharNerd-ExtraBoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 48.7
   },
   {
-   "name": "SuharCondensed-Italic",
+   "name": "Suhar-Black",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-Black.ttf",
+    "../dist/otf/Suhar-Black.otf",
+    "../dist/ttf/SuharNerd-Black.ttf",
+    "../dist/otf/SuharNerd-Black.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 47.7
   },
   {
-   "name": "SuharCondensed-Light",
+   "name": "Suhar-BlackItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/Suhar-BlackItalic.ttf",
+    "../dist/otf/Suhar-BlackItalic.otf",
+    "../dist/ttf/SuharNerd-BlackItalic.ttf",
+    "../dist/otf/SuharNerd-BlackItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharCondensed-LightItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharCondensed-Medium",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharCondensed-MediumItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharCondensed-Regular",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharCondensed-SemiBold",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharCondensed-SemiBoldItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharMono-Bold",
-   "glyphs": 3037,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharMono-BoldItalic",
-   "glyphs": 3037,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharMono-ExtraBold",
-   "glyphs": 3037,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharMono-ExtraBoldItalic",
-   "glyphs": 3037,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharMono-Italic",
-   "glyphs": 3037,
-   "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 46.8
   },
   {
    "name": "SuharMono-Light",
    "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-Light.ttf",
+    "../dist/otf/SuharMono-Light.otf",
+    "../dist/ttf/SuharNerdMono-Light.ttf",
+    "../dist/otf/SuharNerdMono-Light.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 40.7
   },
   {
    "name": "SuharMono-LightItalic",
    "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-LightItalic.ttf",
+    "../dist/otf/SuharMono-LightItalic.otf",
+    "../dist/ttf/SuharNerdMono-LightItalic.ttf",
+    "../dist/otf/SuharNerdMono-LightItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharMono-Medium",
-   "glyphs": 3037,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharMono-MediumItalic",
-   "glyphs": 3037,
-   "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 40.7
   },
   {
    "name": "SuharMono-Regular",
    "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-Regular.ttf",
+    "../dist/otf/SuharMono-Regular.otf",
+    "../dist/ttf/SuharNerdMono-Regular.ttf",
+    "../dist/otf/SuharNerdMono-Regular.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 39.7
+  },
+  {
+   "name": "SuharMono-Italic",
+   "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-Italic.ttf",
+    "../dist/otf/SuharMono-Italic.otf",
+    "../dist/ttf/SuharNerdMono-Italic.ttf",
+    "../dist/otf/SuharNerdMono-Italic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 40.9
+  },
+  {
+   "name": "SuharMono-Medium",
+   "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-Medium.ttf",
+    "../dist/otf/SuharMono-Medium.otf",
+    "../dist/ttf/SuharNerdMono-Medium.ttf",
+    "../dist/otf/SuharNerdMono-Medium.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 40.9
+  },
+  {
+   "name": "SuharMono-MediumItalic",
+   "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-MediumItalic.ttf",
+    "../dist/otf/SuharMono-MediumItalic.otf",
+    "../dist/ttf/SuharNerdMono-MediumItalic.ttf",
+    "../dist/otf/SuharNerdMono-MediumItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 40.8
   },
   {
    "name": "SuharMono-SemiBold",
    "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-SemiBold.ttf",
+    "../dist/otf/SuharMono-SemiBold.otf",
+    "../dist/ttf/SuharNerdMono-SemiBold.ttf",
+    "../dist/otf/SuharNerdMono-SemiBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 41.0
   },
   {
    "name": "SuharMono-SemiBoldItalic",
    "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-SemiBoldItalic.ttf",
+    "../dist/otf/SuharMono-SemiBoldItalic.otf",
+    "../dist/ttf/SuharNerdMono-SemiBoldItalic.ttf",
+    "../dist/otf/SuharNerdMono-SemiBoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 41.8
   },
   {
-   "name": "SuharNaskh-Bold",
-   "glyphs": 3021,
+   "name": "SuharMono-Bold",
+   "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-Bold.ttf",
+    "../dist/otf/SuharMono-Bold.otf",
+    "../dist/ttf/SuharNerdMono-Bold.ttf",
+    "../dist/otf/SuharNerdMono-Bold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 39.7
   },
   {
-   "name": "SuharNaskh-BoldItalic",
-   "glyphs": 3021,
+   "name": "SuharMono-BoldItalic",
+   "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-BoldItalic.ttf",
+    "../dist/otf/SuharMono-BoldItalic.otf",
+    "../dist/ttf/SuharNerdMono-BoldItalic.ttf",
+    "../dist/otf/SuharNerdMono-BoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 39.5
   },
   {
-   "name": "SuharNaskh-ExtraBold",
-   "glyphs": 3021,
+   "name": "SuharMono-ExtraBold",
+   "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-ExtraBold.ttf",
+    "../dist/otf/SuharMono-ExtraBold.otf",
+    "../dist/ttf/SuharNerdMono-ExtraBold.ttf",
+    "../dist/otf/SuharNerdMono-ExtraBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 40.7
   },
   {
-   "name": "SuharNaskh-ExtraBoldItalic",
-   "glyphs": 3021,
+   "name": "SuharMono-ExtraBoldItalic",
+   "glyphs": 3037,
+   "files": [
+    "../dist/ttf/SuharMono-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharMono-ExtraBoldItalic.otf",
+    "../dist/ttf/SuharNerdMono-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharNerdMono-ExtraBoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 41.2
   },
   {
-   "name": "SuharNaskh-Italic",
+   "name": "SuharCondensed-Light",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-Light.ttf",
+    "../dist/otf/SuharCondensed-Light.otf",
+    "../dist/ttf/SuharNerdCondensed-Light.ttf",
+    "../dist/otf/SuharNerdCondensed-Light.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 45.6
+  },
+  {
+   "name": "SuharCondensed-LightItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-LightItalic.ttf",
+    "../dist/otf/SuharCondensed-LightItalic.otf",
+    "../dist/ttf/SuharNerdCondensed-LightItalic.ttf",
+    "../dist/otf/SuharNerdCondensed-LightItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 46.7
+  },
+  {
+   "name": "SuharCondensed-Regular",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-Regular.ttf",
+    "../dist/otf/SuharCondensed-Regular.otf",
+    "../dist/ttf/SuharNerdCondensed-Regular.ttf",
+    "../dist/otf/SuharNerdCondensed-Regular.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 44.5
+  },
+  {
+   "name": "SuharCondensed-Italic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-Italic.ttf",
+    "../dist/otf/SuharCondensed-Italic.otf",
+    "../dist/ttf/SuharNerdCondensed-Italic.ttf",
+    "../dist/otf/SuharNerdCondensed-Italic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 44.8
+  },
+  {
+   "name": "SuharCondensed-Medium",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-Medium.ttf",
+    "../dist/otf/SuharCondensed-Medium.otf",
+    "../dist/ttf/SuharNerdCondensed-Medium.ttf",
+    "../dist/otf/SuharNerdCondensed-Medium.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 43.0
+  },
+  {
+   "name": "SuharCondensed-MediumItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-MediumItalic.ttf",
+    "../dist/otf/SuharCondensed-MediumItalic.otf",
+    "../dist/ttf/SuharNerdCondensed-MediumItalic.ttf",
+    "../dist/otf/SuharNerdCondensed-MediumItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 43.7
+  },
+  {
+   "name": "SuharCondensed-SemiBold",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-SemiBold.ttf",
+    "../dist/otf/SuharCondensed-SemiBold.otf",
+    "../dist/ttf/SuharNerdCondensed-SemiBold.ttf",
+    "../dist/otf/SuharNerdCondensed-SemiBold.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 41.9
+  },
+  {
+   "name": "SuharCondensed-SemiBoldItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-SemiBoldItalic.ttf",
+    "../dist/otf/SuharCondensed-SemiBoldItalic.otf",
+    "../dist/ttf/SuharNerdCondensed-SemiBoldItalic.ttf",
+    "../dist/otf/SuharNerdCondensed-SemiBoldItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 44.6
+  },
+  {
+   "name": "SuharCondensed-Bold",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-Bold.ttf",
+    "../dist/otf/SuharCondensed-Bold.otf",
+    "../dist/ttf/SuharNerdCondensed-Bold.ttf",
+    "../dist/otf/SuharNerdCondensed-Bold.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 42.7
+  },
+  {
+   "name": "SuharCondensed-BoldItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-BoldItalic.ttf",
+    "../dist/otf/SuharCondensed-BoldItalic.otf",
+    "../dist/ttf/SuharNerdCondensed-BoldItalic.ttf",
+    "../dist/otf/SuharNerdCondensed-BoldItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 44.3
+  },
+  {
+   "name": "SuharCondensed-ExtraBold",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-ExtraBold.ttf",
+    "../dist/otf/SuharCondensed-ExtraBold.otf",
+    "../dist/ttf/SuharNerdCondensed-ExtraBold.ttf",
+    "../dist/otf/SuharNerdCondensed-ExtraBold.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 42.7
+  },
+  {
+   "name": "SuharCondensed-ExtraBoldItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharCondensed-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharCondensed-ExtraBoldItalic.otf",
+    "../dist/ttf/SuharNerdCondensed-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharNerdCondensed-ExtraBoldItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 43.5
   },
   {
    "name": "SuharNaskh-Light",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-Light.ttf",
+    "../dist/otf/SuharNaskh-Light.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 21.5
   },
   {
    "name": "SuharNaskh-LightItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-LightItalic.ttf",
+    "../dist/otf/SuharNaskh-LightItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharNaskh-Medium",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharNaskh-MediumItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 26.3
   },
   {
    "name": "SuharNaskh-Regular",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-Regular.ttf",
+    "../dist/otf/SuharNaskh-Regular.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 23.9
+  },
+  {
+   "name": "SuharNaskh-Italic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-Italic.ttf",
+    "../dist/otf/SuharNaskh-Italic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 24.6
+  },
+  {
+   "name": "SuharNaskh-Medium",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-Medium.ttf",
+    "../dist/otf/SuharNaskh-Medium.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 23.7
+  },
+  {
+   "name": "SuharNaskh-MediumItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-MediumItalic.ttf",
+    "../dist/otf/SuharNaskh-MediumItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 23.6
   },
   {
    "name": "SuharNaskh-SemiBold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-SemiBold.ttf",
+    "../dist/otf/SuharNaskh-SemiBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 23.6
   },
   {
    "name": "SuharNaskh-SemiBoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-SemiBoldItalic.ttf",
+    "../dist/otf/SuharNaskh-SemiBoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 23.7
   },
   {
-   "name": "SuharNaskhCaption-Bold",
+   "name": "SuharNaskh-Bold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-Bold.ttf",
+    "../dist/otf/SuharNaskh-Bold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 24.0
   },
   {
-   "name": "SuharNaskhCaption-BoldItalic",
+   "name": "SuharNaskh-BoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-BoldItalic.ttf",
+    "../dist/otf/SuharNaskh-BoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 22.7
   },
   {
-   "name": "SuharNaskhCaption-Italic",
+   "name": "SuharNaskh-ExtraBold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-ExtraBold.ttf",
+    "../dist/otf/SuharNaskh-ExtraBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 23.9
   },
   {
-   "name": "SuharNaskhCaption-Medium",
+   "name": "SuharNaskh-ExtraBoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskh-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharNaskh-ExtraBoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharNaskhCaption-MediumItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharNaskhCaption-Regular",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharNaskhCaption-SemiBold",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharNaskhCaption-SemiBoldItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharNaskhDisplay-Bold",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharNaskhDisplay-Medium",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 23.6
   },
   {
    "name": "SuharNaskhDisplay-Regular",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhDisplay-Regular.ttf",
+    "../dist/otf/SuharNaskhDisplay-Regular.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 24.4
+  },
+  {
+   "name": "SuharNaskhDisplay-Medium",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhDisplay-Medium.ttf",
+    "../dist/otf/SuharNaskhDisplay-Medium.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 23.7
   },
   {
    "name": "SuharNaskhDisplay-SemiBold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhDisplay-SemiBold.ttf",
+    "../dist/otf/SuharNaskhDisplay-SemiBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 24.3
   },
   {
-   "name": "SuharSahafa-Bold",
+   "name": "SuharNaskhDisplay-Bold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhDisplay-Bold.ttf",
+    "../dist/otf/SuharNaskhDisplay-Bold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafa-BoldItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafa-ExtraBold",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafa-ExtraBoldItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafa-Italic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 24.3
   },
   {
    "name": "SuharSahafa-Light",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-Light.ttf",
+    "../dist/otf/SuharSahafa-Light.otf",
+    "../dist/ttf/SuharNerdSahafa-Light.ttf",
+    "../dist/otf/SuharNerdSahafa-Light.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 49.6
   },
   {
    "name": "SuharSahafa-LightItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-LightItalic.ttf",
+    "../dist/otf/SuharSahafa-LightItalic.otf",
+    "../dist/ttf/SuharNerdSahafa-LightItalic.ttf",
+    "../dist/otf/SuharNerdSahafa-LightItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafa-Medium",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafa-MediumItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 49.4
   },
   {
    "name": "SuharSahafa-Regular",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-Regular.ttf",
+    "../dist/otf/SuharSahafa-Regular.otf",
+    "../dist/ttf/SuharNerdSahafa-Regular.ttf",
+    "../dist/otf/SuharNerdSahafa-Regular.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 47.1
+  },
+  {
+   "name": "SuharSahafa-Italic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-Italic.ttf",
+    "../dist/otf/SuharSahafa-Italic.otf",
+    "../dist/ttf/SuharNerdSahafa-Italic.ttf",
+    "../dist/otf/SuharNerdSahafa-Italic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 50.1
+  },
+  {
+   "name": "SuharSahafa-Medium",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-Medium.ttf",
+    "../dist/otf/SuharSahafa-Medium.otf",
+    "../dist/ttf/SuharNerdSahafa-Medium.ttf",
+    "../dist/otf/SuharNerdSahafa-Medium.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 47.3
+  },
+  {
+   "name": "SuharSahafa-MediumItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-MediumItalic.ttf",
+    "../dist/otf/SuharSahafa-MediumItalic.otf",
+    "../dist/ttf/SuharNerdSahafa-MediumItalic.ttf",
+    "../dist/otf/SuharNerdSahafa-MediumItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 50.0
   },
   {
    "name": "SuharSahafa-SemiBold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-SemiBold.ttf",
+    "../dist/otf/SuharSahafa-SemiBold.otf",
+    "../dist/ttf/SuharNerdSahafa-SemiBold.ttf",
+    "../dist/otf/SuharNerdSahafa-SemiBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 47.8
   },
   {
    "name": "SuharSahafa-SemiBoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-SemiBoldItalic.ttf",
+    "../dist/otf/SuharSahafa-SemiBoldItalic.otf",
+    "../dist/ttf/SuharNerdSahafa-SemiBoldItalic.ttf",
+    "../dist/otf/SuharNerdSahafa-SemiBoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 50.0
   },
   {
-   "name": "SuharSahafaCaption-Bold",
+   "name": "SuharSahafa-Bold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-Bold.ttf",
+    "../dist/otf/SuharSahafa-Bold.otf",
+    "../dist/ttf/SuharNerdSahafa-Bold.ttf",
+    "../dist/otf/SuharNerdSahafa-Bold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 48.1
   },
   {
-   "name": "SuharSahafaCaption-BoldItalic",
+   "name": "SuharSahafa-BoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-BoldItalic.ttf",
+    "../dist/otf/SuharSahafa-BoldItalic.otf",
+    "../dist/ttf/SuharNerdSahafa-BoldItalic.ttf",
+    "../dist/otf/SuharNerdSahafa-BoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 50.7
   },
   {
-   "name": "SuharSahafaCaption-Italic",
+   "name": "SuharSahafa-ExtraBold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-ExtraBold.ttf",
+    "../dist/otf/SuharSahafa-ExtraBold.otf",
+    "../dist/ttf/SuharNerdSahafa-ExtraBold.ttf",
+    "../dist/otf/SuharNerdSahafa-ExtraBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 48.8
   },
   {
-   "name": "SuharSahafaCaption-Medium",
+   "name": "SuharSahafa-ExtraBoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafa-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharSahafa-ExtraBoldItalic.otf",
+    "../dist/ttf/SuharNerdSahafa-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharNerdSahafa-ExtraBoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaCaption-MediumItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaCaption-Regular",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaCaption-SemiBold",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaCaption-SemiBoldItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaHeadline-Black",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaHeadline-BlackItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaHeadline-Bold",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaHeadline-BoldItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaHeadline-ExtraBold",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaHeadline-ExtraBoldItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaHeadline-Italic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 50.4
   },
   {
    "name": "SuharSahafaHeadline-Light",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-Light.ttf",
+    "../dist/otf/SuharSahafaHeadline-Light.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-Light.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-Light.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 50.4
   },
   {
    "name": "SuharSahafaHeadline-LightItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-LightItalic.ttf",
+    "../dist/otf/SuharSahafaHeadline-LightItalic.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-LightItalic.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-LightItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaHeadline-Medium",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
-  },
-  {
-   "name": "SuharSahafaHeadline-MediumItalic",
-   "glyphs": 3021,
-   "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 53.4
   },
   {
    "name": "SuharSahafaHeadline-Regular",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-Regular.ttf",
+    "../dist/otf/SuharSahafaHeadline-Regular.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-Regular.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-Regular.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 51.4
+  },
+  {
+   "name": "SuharSahafaHeadline-Italic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-Italic.ttf",
+    "../dist/otf/SuharSahafaHeadline-Italic.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-Italic.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-Italic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 56.5
+  },
+  {
+   "name": "SuharSahafaHeadline-Medium",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-Medium.ttf",
+    "../dist/otf/SuharSahafaHeadline-Medium.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-Medium.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-Medium.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 53.0
+  },
+  {
+   "name": "SuharSahafaHeadline-MediumItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-MediumItalic.ttf",
+    "../dist/otf/SuharSahafaHeadline-MediumItalic.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-MediumItalic.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-MediumItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 54.3
   },
   {
    "name": "SuharSahafaHeadline-SemiBold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-SemiBold.ttf",
+    "../dist/otf/SuharSahafaHeadline-SemiBold.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-SemiBold.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-SemiBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 51.7
   },
   {
    "name": "SuharSahafaHeadline-SemiBoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-SemiBoldItalic.ttf",
+    "../dist/otf/SuharSahafaHeadline-SemiBoldItalic.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-SemiBoldItalic.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-SemiBoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 52.9
   },
   {
-   "name": "SuharTypewriter-Bold",
+   "name": "SuharSahafaHeadline-Bold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-Bold.ttf",
+    "../dist/otf/SuharSahafaHeadline-Bold.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-Bold.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-Bold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 51.3
   },
   {
-   "name": "SuharTypewriter-BoldItalic",
+   "name": "SuharSahafaHeadline-BoldItalic",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-BoldItalic.ttf",
+    "../dist/otf/SuharSahafaHeadline-BoldItalic.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-BoldItalic.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-BoldItalic.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 53.4
   },
   {
-   "name": "SuharTypewriter-Italic",
+   "name": "SuharSahafaHeadline-ExtraBold",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-ExtraBold.ttf",
+    "../dist/otf/SuharSahafaHeadline-ExtraBold.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-ExtraBold.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-ExtraBold.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 51.3
+  },
+  {
+   "name": "SuharSahafaHeadline-ExtraBoldItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharSahafaHeadline-ExtraBoldItalic.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-ExtraBoldItalic.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-ExtraBoldItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 53.5
+  },
+  {
+   "name": "SuharSahafaHeadline-Black",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-Black.ttf",
+    "../dist/otf/SuharSahafaHeadline-Black.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-Black.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-Black.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 51.4
+  },
+  {
+   "name": "SuharSahafaCaption-Regular",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaCaption-Regular.ttf",
+    "../dist/otf/SuharSahafaCaption-Regular.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 29.5
+  },
+  {
+   "name": "SuharSahafaHeadline-BlackItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaHeadline-BlackItalic.ttf",
+    "../dist/otf/SuharSahafaHeadline-BlackItalic.otf",
+    "../dist/ttf/SuharNerdSahafaHeadline-BlackItalic.ttf",
+    "../dist/otf/SuharNerdSahafaHeadline-BlackItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 56.2
+  },
+  {
+   "name": "SuharSahafaCaption-Italic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaCaption-Italic.ttf",
+    "../dist/otf/SuharSahafaCaption-Italic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 27.5
+  },
+  {
+   "name": "SuharSahafaCaption-Medium",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaCaption-Medium.ttf",
+    "../dist/otf/SuharSahafaCaption-Medium.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 28.4
+  },
+  {
+   "name": "SuharSahafaCaption-MediumItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaCaption-MediumItalic.ttf",
+    "../dist/otf/SuharSahafaCaption-MediumItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 31.5
+  },
+  {
+   "name": "SuharSahafaCaption-SemiBold",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaCaption-SemiBold.ttf",
+    "../dist/otf/SuharSahafaCaption-SemiBold.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 29.8
+  },
+  {
+   "name": "SuharSahafaCaption-SemiBoldItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaCaption-SemiBoldItalic.ttf",
+    "../dist/otf/SuharSahafaCaption-SemiBoldItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 31.6
+  },
+  {
+   "name": "SuharSahafaCaption-Bold",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaCaption-Bold.ttf",
+    "../dist/otf/SuharSahafaCaption-Bold.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 28.2
+  },
+  {
+   "name": "SuharSahafaCaption-BoldItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharSahafaCaption-BoldItalic.ttf",
+    "../dist/otf/SuharSahafaCaption-BoldItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 30.4
+  },
+  {
+   "name": "SuharNaskhCaption-Regular",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhCaption-Regular.ttf",
+    "../dist/otf/SuharNaskhCaption-Regular.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 26.0
+  },
+  {
+   "name": "SuharNaskhCaption-Italic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhCaption-Italic.ttf",
+    "../dist/otf/SuharNaskhCaption-Italic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 25.2
+  },
+  {
+   "name": "SuharNaskhCaption-Medium",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhCaption-Medium.ttf",
+    "../dist/otf/SuharNaskhCaption-Medium.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 24.9
+  },
+  {
+   "name": "SuharNaskhCaption-MediumItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhCaption-MediumItalic.ttf",
+    "../dist/otf/SuharNaskhCaption-MediumItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 25.7
+  },
+  {
+   "name": "SuharNaskhCaption-SemiBold",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhCaption-SemiBold.ttf",
+    "../dist/otf/SuharNaskhCaption-SemiBold.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 25.0
+  },
+  {
+   "name": "SuharNaskhCaption-SemiBoldItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhCaption-SemiBoldItalic.ttf",
+    "../dist/otf/SuharNaskhCaption-SemiBoldItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 25.6
+  },
+  {
+   "name": "SuharNaskhCaption-Bold",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhCaption-Bold.ttf",
+    "../dist/otf/SuharNaskhCaption-Bold.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 25.8
+  },
+  {
+   "name": "SuharNaskhCaption-BoldItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharNaskhCaption-BoldItalic.ttf",
+    "../dist/otf/SuharNaskhCaption-BoldItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 27.1
   },
   {
    "name": "SuharTypewriter-Regular",
    "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharTypewriter-Regular.ttf",
+    "../dist/otf/SuharTypewriter-Regular.otf"
+   ],
    "hinted": true,
-   "otf_hinted": true
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [
+    "uni0611"
+   ],
+   "time": 42.0
+  },
+  {
+   "name": "SuharTypewriter-Italic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharTypewriter-Italic.ttf",
+    "../dist/otf/SuharTypewriter-Italic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 31.9
+  },
+  {
+   "name": "SuharTypewriter-Bold",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharTypewriter-Bold.ttf",
+    "../dist/otf/SuharTypewriter-Bold.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 29.8
+  },
+  {
+   "name": "SuharTypewriter-BoldItalic",
+   "glyphs": 3021,
+   "files": [
+    "../dist/ttf/SuharTypewriter-BoldItalic.ttf",
+    "../dist/otf/SuharTypewriter-BoldItalic.otf"
+   ],
+   "hinted": true,
+   "otf_hinted": true,
+   "otf_unhinted_glyphs": [],
+   "time": 29.3
   }
  ],
  "variable": [
   {
+   "name": "Suhar[opsz,wght].ttf",
+   "time": 56.9,
+   "files": [
+    "../dist/variable/Suhar[opsz,wght].ttf",
+    "../dist/variable/Suhar[opsz,wght].woff2"
+   ],
+   "dropped_glyphs": [],
+   "trapped_glyphs": 0
+  },
+  {
    "name": "Suhar-Italic[opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz"
+   "time": 56.3,
+   "files": [
+    "../dist/variable/Suhar-Italic[opsz,wght].ttf",
+    "../dist/variable/Suhar-Italic[opsz,wght].woff2"
    ],
-   "dropped_glyphs": []
-  },
-  {
-   "name": "SuharCondensed-Italic[opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz"
-   ],
-   "dropped_glyphs": []
-  },
-  {
-   "name": "SuharCondensed[opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz"
-   ],
-   "dropped_glyphs": []
-  },
-  {
-   "name": "SuharMono-Italic[wght].ttf",
-   "axes": [
-    "wght"
-   ],
-   "dropped_glyphs": []
+   "dropped_glyphs": [],
+   "trapped_glyphs": 0
   },
   {
    "name": "SuharMono[wght].ttf",
-   "axes": [
-    "wght"
+   "time": 10.9,
+   "files": [
+    "../dist/variable/SuharMono[wght].ttf",
+    "../dist/variable/SuharMono[wght].woff2"
    ],
-   "dropped_glyphs": []
+   "dropped_glyphs": [],
+   "trapped_glyphs": 0
   },
   {
-   "name": "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz",
-    "GRAD",
-    "TATW",
-    "CTRS"
+   "name": "SuharMono-Italic[wght].ttf",
+   "time": 10.1,
+   "files": [
+    "../dist/variable/SuharMono-Italic[wght].ttf",
+    "../dist/variable/SuharMono-Italic[wght].woff2"
    ],
-   "dropped_glyphs": []
+   "dropped_glyphs": [],
+   "trapped_glyphs": 0
   },
   {
-   "name": "SuharNaskhDisplay[wght].ttf",
-   "axes": [
-    "wght"
+   "name": "SuharCondensed[opsz,wght].ttf",
+   "time": 49.3,
+   "files": [
+    "../dist/variable/SuharCondensed[opsz,wght].ttf",
+    "../dist/variable/SuharCondensed[opsz,wght].woff2"
    ],
-   "dropped_glyphs": []
+   "dropped_glyphs": [],
+   "trapped_glyphs": 0
+  },
+  {
+   "name": "SuharCondensed-Italic[opsz,wght].ttf",
+   "time": 50.1,
+   "files": [
+    "../dist/variable/SuharCondensed-Italic[opsz,wght].ttf",
+    "../dist/variable/SuharCondensed-Italic[opsz,wght].woff2"
+   ],
+   "dropped_glyphs": [],
+   "trapped_glyphs": 0
   },
   {
    "name": "SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz",
-    "GRAD",
-    "TATW",
-    "CTRS"
+   "time": 139.3,
+   "files": [
+    "../dist/variable/SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf",
+    "../dist/variable/SuharNaskh[CTRS,GRAD,TATW,opsz,wght].woff2"
    ],
-   "dropped_glyphs": []
+   "dropped_glyphs": [],
+   "trapped_glyphs": 0
   },
   {
-   "name": "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz",
-    "GRAD",
-    "TATW",
-    "CTRS"
+   "name": "SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "time": 143.1,
+   "files": [
+    "../dist/variable/SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
+    "../dist/variable/SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].woff2"
    ],
-   "dropped_glyphs": []
+   "dropped_glyphs": [],
+   "trapped_glyphs": 0
   },
   {
-   "name": "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz",
-    "GRAD",
-    "TATW",
-    "CTRS"
+   "name": "SuharNaskhDisplay[wght].ttf",
+   "time": 19.3,
+   "files": [
+    "../dist/variable/SuharNaskhDisplay[wght].ttf",
+    "../dist/variable/SuharNaskhDisplay[wght].woff2"
    ],
-   "dropped_glyphs": []
-  },
-  {
-   "name": "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz",
-    "GRAD",
-    "TATW",
-    "CTRS"
-   ],
-   "dropped_glyphs": []
+   "dropped_glyphs": [],
+   "trapped_glyphs": 0
   },
   {
    "name": "SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz",
-    "GRAD",
-    "TATW",
-    "CTRS"
+   "time": 145.2,
+   "files": [
+    "../dist/variable/SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf",
+    "../dist/variable/SuharSahafa[CTRS,GRAD,TATW,opsz,wght].woff2"
    ],
-   "dropped_glyphs": []
+   "dropped_glyphs": [],
+   "trapped_glyphs": 95
   },
   {
-   "name": "Suhar[opsz,wght].ttf",
-   "axes": [
-    "wght",
-    "opsz"
+   "name": "SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "time": 169.8,
+   "files": [
+    "../dist/variable/SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
+    "../dist/variable/SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].woff2"
    ],
-   "dropped_glyphs": []
+   "dropped_glyphs": [],
+   "trapped_glyphs": 74
+  },
+  {
+   "name": "SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "time": 154.8,
+   "files": [
+    "../dist/variable/SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf",
+    "../dist/variable/SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].woff2"
+   ],
+   "dropped_glyphs": [],
+   "trapped_glyphs": 81
+  },
+  {
+   "name": "SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
+   "time": 158.3,
+   "files": [
+    "../dist/variable/SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf",
+    "../dist/variable/SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].woff2"
+   ],
+   "dropped_glyphs": [],
+   "trapped_glyphs": 71
   }
+ ],
+ "pixel": [
+  "SuharPixel8-Regular.ttf",
+  "SuharPixel9-Regular.ttf",
+  "SuharPixel10-Regular.ttf",
+  "SuharPixel11-Regular.ttf",
+  "SuharPixel12-Regular.ttf",
+  "SuharPixel13-Regular.ttf",
+  "SuharPixel8-Bold.ttf",
+  "SuharPixel9-Bold.ttf",
+  "SuharPixel10-Bold.ttf",
+  "SuharPixel11-Bold.ttf",
+  "SuharPixel12-Bold.ttf",
+  "SuharPixel13-Bold.ttf",
+  "SuharMonoPixel12-Regular.ttf",
+  "SuharMonoPixel14-Regular.ttf",
+  "SuharMonoPixel12-Bold.ttf",
+  "SuharMonoPixel14-Bold.ttf"
  ]
 }
