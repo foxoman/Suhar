@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.9 (November 2026)
+
+**Suhar and Suhar Condensed, tuned for interfaces** (measured against IBM Plex Sans Arabic, `reports/plex-comparison.md`)
+- Initial and medial م sit on the baseline with a full loop; they no longer hang under the line.
+- The loops of ص ض ط ظ are taller, the teeth of ب ت ث ن ي and of س ش lower.
+- Dots are 8 % larger.
+- The word space is 256 units (was 278); Suhar Condensed 220 (was 239). The gap between Arabic words is unchanged.
+
+**Latin** (Suhar, Suhar Condensed and the Naskh families)
+- The ascenders of b d f h k l stand 30 units above the capitals; accents follow.
+
+**Web**
+- The npm package has split fonts for Suhar and Suhar Sahafa: one file per script, with `unicode-range`.
+
+Suhar Mono, Suhar Sahafa and the Arabic of the Naskh families are unchanged.
+
 ## 2.8 (November 2026)
 
 **Fixed**

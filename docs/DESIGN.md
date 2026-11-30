@@ -267,3 +267,16 @@ untouched, and the validation compares them with the release fonts glyph by glyp
 outline dipped a few units below it. After pass 1 of `build_glyphs` every mark is now moved, with its anchors, until
 it clears its origin by 8 units. Composites and mark positioning are computed afterwards, so nothing moves on the
 page.
+
+## Suhar tuned for interfaces (2.9)
+
+`build.screen_tuning` is applied to Suhar and Suhar Condensed, and its Latin part to the Naskh families:
+
+- `rmap`: one vertical map per skeleton. `sad` and `tah` stretch the zone up to the loop top (262 to 286) and leave
+  the stem height alone; `beh` and `seen` compress the tooth (335 to 310, 290 to 270); `meem` raises the loop of the
+  isolated and final forms. Dots and marks follow.
+- `altspec` for `meem.init` and `meem.medi`: the loop sits on the baseline (`k` to `k+225` and `k+205`).
+- The dot size `q` is multiplied by 1.08, the space by 0.92, and the kern of an Arabic word against the space is
+  set to 26 units so that the Arabic word gap stays where it was.
+- `latmap`: lower-case heights between the x-height and the cap height are stretched so that 700 becomes 730; the
+  dots of i and j stay; an accent on a tall letter is anchored at the new top.

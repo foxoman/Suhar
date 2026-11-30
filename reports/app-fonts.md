@@ -4,14 +4,14 @@ Made by `tools/make_app_fonts.py` from the release fonts: no hinting, only the l
 
 | file | contents | characters | glyphs | size (KB) | release font (KB) |
 |---|---|---:|---:|---:|---:|
-| SuharApp-Regular.ttf | Suhar, every language | 1929 | 1959 | 255 | 511 |
-| SuharApp-Bold.ttf | Suhar, every language | 1929 | 1959 | 261 | 535 |
-| SuharApp-Italic.ttf | Suhar, every language | 1929 | 1959 | 262 | 516 |
-| SuharApp-BoldItalic.ttf | Suhar, every language | 1929 | 1959 | 266 | 539 |
-| SuharAppLite-Regular.ttf | Suhar, Arabic and Western European Latin | 644 | 632 | 80 | 511 |
-| SuharAppLite-Bold.ttf | Suhar, Arabic and Western European Latin | 644 | 632 | 80 | 535 |
-| SuharAppLite-Italic.ttf | Suhar, Arabic and Western European Latin | 644 | 632 | 82 | 516 |
-| SuharAppLite-BoldItalic.ttf | Suhar, Arabic and Western European Latin | 644 | 632 | 83 | 539 |
+| SuharApp-Regular.ttf | Suhar, every language | 1929 | 1959 | 256 | 514 |
+| SuharApp-Bold.ttf | Suhar, every language | 1929 | 1959 | 260 | 533 |
+| SuharApp-Italic.ttf | Suhar, every language | 1929 | 1959 | 260 | 512 |
+| SuharApp-BoldItalic.ttf | Suhar, every language | 1929 | 1959 | 266 | 537 |
+| SuharAppLite-Regular.ttf | Suhar, Arabic and Western European Latin | 644 | 632 | 80 | 514 |
+| SuharAppLite-Bold.ttf | Suhar, Arabic and Western European Latin | 644 | 632 | 80 | 533 |
+| SuharAppLite-Italic.ttf | Suhar, Arabic and Western European Latin | 644 | 632 | 82 | 512 |
+| SuharAppLite-BoldItalic.ttf | Suhar, Arabic and Western European Latin | 644 | 632 | 83 | 537 |
 | SuharAppRead-Regular.ttf | Suhar Sahafa, every language | 1929 | 2029 | 270 | 541 |
 | SuharAppRead-Bold.ttf | Suhar Sahafa, every language | 1929 | 2029 | 285 | 558 |
 | SuharAppRead-Italic.ttf | Suhar Sahafa, every language | 1929 | 2029 | 273 | 549 |
@@ -24,9 +24,9 @@ The line box of the fonts is 940 above and -360 below the baseline (1000 units p
 | file | plain text: top | bottom | fully vowelled text: top | bottom |
 |---|---:|---:|---:|---:|
 | SuharApp-Regular.ttf | 939 | -281 | 1260 | -548 |
-| SuharApp-Bold.ttf | 955 | -363 | 1277 | -638 |
+| SuharApp-Bold.ttf | 955 | -378 | 1277 | -653 |
 | SuharAppLite-Regular.ttf | 939 | -281 | 1260 | -548 |
-| SuharAppLite-Bold.ttf | 955 | -363 | 1277 | -638 |
+| SuharAppLite-Bold.ttf | 955 | -378 | 1277 | -653 |
 | SuharAppRead-Regular.ttf | 936 | -363 | 1265 | -607 |
 | SuharAppRead-Bold.ttf | 949 | -430 | 1281 | -709 |
 

@@ -2,7 +2,7 @@
 
 Produced by `tools/validate.py` from the compiled files in `dist/`. Shaping uses HarfBuzz, rasterisation uses FreeType (with the fonts' own TrueType hinting), structure checks use fontTools and the OpenType Sanitizer.
 
-**3140 checks passed, 0 failed.**
+**3160 checks passed, 0 failed.**
 
 ## All checks
 
@@ -7562,6 +7562,29 @@ Produced by `tools/validate.py` from the compiled files in `dist/`. Shaping uses
 - PASS — SuharAppRead: shapes "الاستعمالات المعلم في كال" exactly as the release font does
 - PASS — SuharApp keeps every language (Greek, Cyrillic, Persian, Urdu); SuharAppLite does not
 
+### interface
+
+- PASS — Suhar-Regular: initial and medial meem sit on the baseline (nothing under the line) and their loop is at least 330 units tall
+- PASS — Suhar-Regular: the loop of sad is at least as tall as a tooth of beh less 10 units
+- PASS — Suhar-Regular: the ascender of l stands 20 to 45 units above the capitals; the dot of i is not raised
+- PASS — Suhar-Regular: an accent clears the taller ascender (l with acute is taller than l by at least 120)
+- PASS — Suhar-Bold: initial and medial meem sit on the baseline (nothing under the line) and their loop is at least 330 units tall
+- PASS — Suhar-Bold: the loop of sad is at least as tall as a tooth of beh less 10 units
+- PASS — Suhar-Bold: the ascender of l stands 20 to 45 units above the capitals; the dot of i is not raised
+- PASS — Suhar-Bold: an accent clears the taller ascender (l with acute is taller than l by at least 120)
+- PASS — Suhar-Italic: initial and medial meem sit on the baseline (nothing under the line) and their loop is at least 330 units tall
+- PASS — Suhar-Italic: the loop of sad is at least as tall as a tooth of beh less 10 units
+- PASS — Suhar-Italic: the ascender of l stands 20 to 45 units above the capitals; the dot of i is not raised
+- PASS — Suhar-Italic: an accent clears the taller ascender (l with acute is taller than l by at least 120)
+- PASS — SuharCondensed-Regular: initial and medial meem sit on the baseline (nothing under the line) and their loop is at least 330 units tall
+- PASS — SuharCondensed-Regular: the loop of sad is at least as tall as a tooth of beh less 10 units
+- PASS — SuharCondensed-Regular: the ascender of l stands 20 to 45 units above the capitals; the dot of i is not raised
+- PASS — SuharCondensed-Regular: an accent clears the taller ascender (l with acute is taller than l by at least 120)
+- PASS — Suhar: the word space is 256 units; Suhar Condensed 220; Suhar Mono keeps its cell
+- PASS — Suhar Naskh keeps its medial meem under the line (the change is for the sans only), and takes the taller ascender
+- PASS — Suhar Mono is unchanged in height (l is as tall as the capitals)
+- PASS — Suhar: marks stand over the raised meem (fatha above the loop)
+
 ### word space
 
 - PASS — Suhar-Black: optical gap between two Arabic words is even (standard deviation under 18 units, range under 120) and up to 90 units tighter than the Latin gap
@@ -7683,30 +7706,30 @@ Produced by `tools/validate.py` from the compiled files in `dist/`. Shaping uses
 |---|---:|---:|---:|
 | otf/Suhar-Black.otf | 3021 | 2469 | 569 |
 | otf/Suhar-BlackItalic.otf | 3021 | 2469 | 551 |
-| otf/Suhar-Bold.otf | 3021 | 2469 | 568 |
-| otf/Suhar-BoldItalic.otf | 3021 | 2469 | 553 |
-| otf/Suhar-ExtraBold.otf | 3021 | 2469 | 571 |
-| otf/Suhar-ExtraBoldItalic.otf | 3021 | 2469 | 553 |
-| otf/Suhar-Italic.otf | 3021 | 2469 | 542 |
-| otf/Suhar-Light.otf | 3021 | 2469 | 542 |
-| otf/Suhar-LightItalic.otf | 3021 | 2469 | 547 |
-| otf/Suhar-Medium.otf | 3021 | 2469 | 555 |
-| otf/Suhar-MediumItalic.otf | 3021 | 2469 | 538 |
-| otf/Suhar-Regular.otf | 3021 | 2469 | 541 |
-| otf/Suhar-SemiBold.otf | 3021 | 2469 | 570 |
-| otf/Suhar-SemiBoldItalic.otf | 3021 | 2469 | 551 |
-| otf/SuharCondensed-Bold.otf | 3021 | 2469 | 547 |
+| otf/Suhar-Bold.otf | 3021 | 2469 | 567 |
+| otf/Suhar-BoldItalic.otf | 3021 | 2469 | 554 |
+| otf/Suhar-ExtraBold.otf | 3021 | 2469 | 570 |
+| otf/Suhar-ExtraBoldItalic.otf | 3021 | 2469 | 554 |
+| otf/Suhar-Italic.otf | 3021 | 2469 | 538 |
+| otf/Suhar-Light.otf | 3021 | 2469 | 545 |
+| otf/Suhar-LightItalic.otf | 3021 | 2469 | 544 |
+| otf/Suhar-Medium.otf | 3021 | 2469 | 556 |
+| otf/Suhar-MediumItalic.otf | 3021 | 2469 | 541 |
+| otf/Suhar-Regular.otf | 3021 | 2469 | 543 |
+| otf/Suhar-SemiBold.otf | 3021 | 2469 | 571 |
+| otf/Suhar-SemiBoldItalic.otf | 3021 | 2469 | 552 |
+| otf/SuharCondensed-Bold.otf | 3021 | 2469 | 541 |
 | otf/SuharCondensed-BoldItalic.otf | 3021 | 2469 | 532 |
-| otf/SuharCondensed-ExtraBold.otf | 3021 | 2469 | 551 |
+| otf/SuharCondensed-ExtraBold.otf | 3021 | 2469 | 549 |
 | otf/SuharCondensed-ExtraBoldItalic.otf | 3021 | 2469 | 534 |
-| otf/SuharCondensed-Italic.otf | 3021 | 2469 | 517 |
-| otf/SuharCondensed-Light.otf | 3021 | 2469 | 525 |
-| otf/SuharCondensed-LightItalic.otf | 3021 | 2469 | 525 |
+| otf/SuharCondensed-Italic.otf | 3021 | 2469 | 518 |
+| otf/SuharCondensed-Light.otf | 3021 | 2469 | 526 |
+| otf/SuharCondensed-LightItalic.otf | 3021 | 2469 | 522 |
 | otf/SuharCondensed-Medium.otf | 3021 | 2469 | 529 |
-| otf/SuharCondensed-MediumItalic.otf | 3021 | 2469 | 523 |
-| otf/SuharCondensed-Regular.otf | 3021 | 2469 | 524 |
+| otf/SuharCondensed-MediumItalic.otf | 3021 | 2469 | 524 |
+| otf/SuharCondensed-Regular.otf | 3021 | 2469 | 523 |
 | otf/SuharCondensed-SemiBold.otf | 3021 | 2469 | 542 |
-| otf/SuharCondensed-SemiBoldItalic.otf | 3021 | 2469 | 528 |
+| otf/SuharCondensed-SemiBoldItalic.otf | 3021 | 2469 | 529 |
 | otf/SuharMono-Bold.otf | 3037 | 2469 | 440 |
 | otf/SuharMono-BoldItalic.otf | 3037 | 2469 | 434 |
 | otf/SuharMono-ExtraBold.otf | 3037 | 2469 | 441 |
@@ -7725,18 +7748,18 @@ Produced by `tools/validate.py` from the compiled files in `dist/`. Shaping uses
 | otf/SuharNaskh-ExtraBoldItalic.otf | 3021 | 2469 | 551 |
 | otf/SuharNaskh-Italic.otf | 3021 | 2469 | 540 |
 | otf/SuharNaskh-Light.otf | 3021 | 2469 | 540 |
-| otf/SuharNaskh-LightItalic.otf | 3021 | 2469 | 537 |
+| otf/SuharNaskh-LightItalic.otf | 3021 | 2469 | 536 |
 | otf/SuharNaskh-Medium.otf | 3021 | 2469 | 554 |
 | otf/SuharNaskh-MediumItalic.otf | 3021 | 2469 | 543 |
-| otf/SuharNaskh-Regular.otf | 3021 | 2469 | 543 |
+| otf/SuharNaskh-Regular.otf | 3021 | 2469 | 542 |
 | otf/SuharNaskh-SemiBold.otf | 3021 | 2469 | 564 |
 | otf/SuharNaskh-SemiBoldItalic.otf | 3021 | 2469 | 551 |
 | otf/SuharNaskhCaption-Bold.otf | 3021 | 2469 | 595 |
 | otf/SuharNaskhCaption-BoldItalic.otf | 3021 | 2469 | 583 |
 | otf/SuharNaskhCaption-Italic.otf | 3021 | 2469 | 553 |
 | otf/SuharNaskhCaption-Medium.otf | 3021 | 2469 | 580 |
-| otf/SuharNaskhCaption-MediumItalic.otf | 3021 | 2469 | 572 |
-| otf/SuharNaskhCaption-Regular.otf | 3021 | 2469 | 560 |
+| otf/SuharNaskhCaption-MediumItalic.otf | 3021 | 2469 | 571 |
+| otf/SuharNaskhCaption-Regular.otf | 3021 | 2469 | 561 |
 | otf/SuharNaskhCaption-SemiBold.otf | 3021 | 2469 | 592 |
 | otf/SuharNaskhCaption-SemiBoldItalic.otf | 3021 | 2469 | 574 |
 | otf/SuharNaskhDisplay-Bold.otf | 3021 | 2469 | 572 |
@@ -7745,30 +7768,30 @@ Produced by `tools/validate.py` from the compiled files in `dist/`. Shaping uses
 | otf/SuharNaskhDisplay-SemiBold.otf | 3021 | 2469 | 570 |
 | otf/SuharNerd-Black.otf | 13616 | 13064 | 3297 |
 | otf/SuharNerd-BlackItalic.otf | 13616 | 13064 | 3279 |
-| otf/SuharNerd-Bold.otf | 13616 | 13064 | 3296 |
-| otf/SuharNerd-BoldItalic.otf | 13616 | 13064 | 3281 |
-| otf/SuharNerd-ExtraBold.otf | 13616 | 13064 | 3299 |
-| otf/SuharNerd-ExtraBoldItalic.otf | 13616 | 13064 | 3280 |
-| otf/SuharNerd-Italic.otf | 13616 | 13064 | 3270 |
-| otf/SuharNerd-Light.otf | 13616 | 13064 | 3270 |
-| otf/SuharNerd-LightItalic.otf | 13616 | 13064 | 3274 |
-| otf/SuharNerd-Medium.otf | 13616 | 13064 | 3282 |
-| otf/SuharNerd-MediumItalic.otf | 13616 | 13064 | 3265 |
-| otf/SuharNerd-Regular.otf | 13616 | 13064 | 3269 |
-| otf/SuharNerd-SemiBold.otf | 13616 | 13064 | 3298 |
-| otf/SuharNerd-SemiBoldItalic.otf | 13616 | 13064 | 3279 |
-| otf/SuharNerdCondensed-Bold.otf | 13616 | 13064 | 3275 |
+| otf/SuharNerd-Bold.otf | 13616 | 13064 | 3294 |
+| otf/SuharNerd-BoldItalic.otf | 13616 | 13064 | 3282 |
+| otf/SuharNerd-ExtraBold.otf | 13616 | 13064 | 3298 |
+| otf/SuharNerd-ExtraBoldItalic.otf | 13616 | 13064 | 3282 |
+| otf/SuharNerd-Italic.otf | 13616 | 13064 | 3265 |
+| otf/SuharNerd-Light.otf | 13616 | 13064 | 3272 |
+| otf/SuharNerd-LightItalic.otf | 13616 | 13064 | 3272 |
+| otf/SuharNerd-Medium.otf | 13616 | 13064 | 3283 |
+| otf/SuharNerd-MediumItalic.otf | 13616 | 13064 | 3268 |
+| otf/SuharNerd-Regular.otf | 13616 | 13064 | 3271 |
+| otf/SuharNerd-SemiBold.otf | 13616 | 13064 | 3299 |
+| otf/SuharNerd-SemiBoldItalic.otf | 13616 | 13064 | 3280 |
+| otf/SuharNerdCondensed-Bold.otf | 13616 | 13064 | 3269 |
 | otf/SuharNerdCondensed-BoldItalic.otf | 13616 | 13064 | 3260 |
-| otf/SuharNerdCondensed-ExtraBold.otf | 13616 | 13064 | 3279 |
+| otf/SuharNerdCondensed-ExtraBold.otf | 13616 | 13064 | 3276 |
 | otf/SuharNerdCondensed-ExtraBoldItalic.otf | 13616 | 13064 | 3261 |
-| otf/SuharNerdCondensed-Italic.otf | 13616 | 13064 | 3245 |
-| otf/SuharNerdCondensed-Light.otf | 13616 | 13064 | 3253 |
-| otf/SuharNerdCondensed-LightItalic.otf | 13616 | 13064 | 3252 |
+| otf/SuharNerdCondensed-Italic.otf | 13616 | 13064 | 3246 |
+| otf/SuharNerdCondensed-Light.otf | 13616 | 13064 | 3254 |
+| otf/SuharNerdCondensed-LightItalic.otf | 13616 | 13064 | 3250 |
 | otf/SuharNerdCondensed-Medium.otf | 13616 | 13064 | 3256 |
 | otf/SuharNerdCondensed-MediumItalic.otf | 13616 | 13064 | 3251 |
-| otf/SuharNerdCondensed-Regular.otf | 13616 | 13064 | 3251 |
-| otf/SuharNerdCondensed-SemiBold.otf | 13616 | 13064 | 3269 |
-| otf/SuharNerdCondensed-SemiBoldItalic.otf | 13616 | 13064 | 3256 |
+| otf/SuharNerdCondensed-Regular.otf | 13616 | 13064 | 3250 |
+| otf/SuharNerdCondensed-SemiBold.otf | 13616 | 13064 | 3270 |
+| otf/SuharNerdCondensed-SemiBoldItalic.otf | 13616 | 13064 | 3257 |
 | otf/SuharNerdMono-Bold.otf | 13632 | 13064 | 3193 |
 | otf/SuharNerdMono-BoldItalic.otf | 13632 | 13064 | 3187 |
 | otf/SuharNerdMono-ExtraBold.otf | 13632 | 13064 | 3193 |
@@ -7845,31 +7868,31 @@ Produced by `tools/validate.py` from the compiled files in `dist/`. Shaping uses
 | otf/SuharTypewriter-BoldItalic.otf | 3021 | 2469 | 661 |
 | otf/SuharTypewriter-Italic.otf | 3021 | 2469 | 639 |
 | otf/SuharTypewriter-Regular.otf | 3021 | 2469 | 629 |
-| ttf/Suhar-Black.ttf | 3021 | 2469 | 537 |
+| ttf/Suhar-Black.ttf | 3021 | 2469 | 536 |
 | ttf/Suhar-BlackItalic.ttf | 3021 | 2469 | 530 |
-| ttf/Suhar-Bold.ttf | 3021 | 2469 | 535 |
-| ttf/Suhar-BoldItalic.ttf | 3021 | 2469 | 539 |
-| ttf/Suhar-ExtraBold.ttf | 3021 | 2469 | 537 |
+| ttf/Suhar-Bold.ttf | 3021 | 2469 | 533 |
+| ttf/Suhar-BoldItalic.ttf | 3021 | 2469 | 537 |
+| ttf/Suhar-ExtraBold.ttf | 3021 | 2469 | 536 |
 | ttf/Suhar-ExtraBoldItalic.ttf | 3021 | 2469 | 526 |
-| ttf/Suhar-Italic.ttf | 3021 | 2469 | 516 |
-| ttf/Suhar-Light.ttf | 3021 | 2469 | 513 |
-| ttf/Suhar-LightItalic.ttf | 3021 | 2469 | 520 |
+| ttf/Suhar-Italic.ttf | 3021 | 2469 | 512 |
+| ttf/Suhar-Light.ttf | 3021 | 2469 | 511 |
+| ttf/Suhar-LightItalic.ttf | 3021 | 2469 | 514 |
 | ttf/Suhar-Medium.ttf | 3021 | 2469 | 523 |
-| ttf/Suhar-MediumItalic.ttf | 3021 | 2469 | 514 |
-| ttf/Suhar-Regular.ttf | 3021 | 2469 | 511 |
+| ttf/Suhar-MediumItalic.ttf | 3021 | 2469 | 516 |
+| ttf/Suhar-Regular.ttf | 3021 | 2469 | 514 |
 | ttf/Suhar-SemiBold.ttf | 3021 | 2469 | 538 |
-| ttf/Suhar-SemiBoldItalic.ttf | 3021 | 2469 | 521 |
-| ttf/SuharCondensed-Bold.ttf | 3021 | 2469 | 514 |
-| ttf/SuharCondensed-BoldItalic.ttf | 3021 | 2469 | 515 |
-| ttf/SuharCondensed-ExtraBold.ttf | 3021 | 2469 | 515 |
-| ttf/SuharCondensed-ExtraBoldItalic.ttf | 3021 | 2469 | 509 |
-| ttf/SuharCondensed-Italic.ttf | 3021 | 2469 | 495 |
-| ttf/SuharCondensed-Light.ttf | 3021 | 2469 | 497 |
-| ttf/SuharCondensed-LightItalic.ttf | 3021 | 2469 | 501 |
-| ttf/SuharCondensed-Medium.ttf | 3021 | 2469 | 504 |
-| ttf/SuharCondensed-MediumItalic.ttf | 3021 | 2469 | 504 |
+| ttf/Suhar-SemiBoldItalic.ttf | 3021 | 2469 | 523 |
+| ttf/SuharCondensed-Bold.ttf | 3021 | 2469 | 509 |
+| ttf/SuharCondensed-BoldItalic.ttf | 3021 | 2469 | 516 |
+| ttf/SuharCondensed-ExtraBold.ttf | 3021 | 2469 | 513 |
+| ttf/SuharCondensed-ExtraBoldItalic.ttf | 3021 | 2469 | 512 |
+| ttf/SuharCondensed-Italic.ttf | 3021 | 2469 | 496 |
+| ttf/SuharCondensed-Light.ttf | 3021 | 2469 | 494 |
+| ttf/SuharCondensed-LightItalic.ttf | 3021 | 2469 | 495 |
+| ttf/SuharCondensed-Medium.ttf | 3021 | 2469 | 505 |
+| ttf/SuharCondensed-MediumItalic.ttf | 3021 | 2469 | 505 |
 | ttf/SuharCondensed-Regular.ttf | 3021 | 2469 | 496 |
-| ttf/SuharCondensed-SemiBold.ttf | 3021 | 2469 | 509 |
+| ttf/SuharCondensed-SemiBold.ttf | 3021 | 2469 | 510 |
 | ttf/SuharCondensed-SemiBoldItalic.ttf | 3021 | 2469 | 506 |
 | ttf/SuharMono-Bold.ttf | 3037 | 2469 | 403 |
 | ttf/SuharMono-BoldItalic.ttf | 3037 | 2469 | 409 |
@@ -7888,50 +7911,50 @@ Produced by `tools/validate.py` from the compiled files in `dist/`. Shaping uses
 | ttf/SuharNaskh-ExtraBold.ttf | 3021 | 2469 | 541 |
 | ttf/SuharNaskh-ExtraBoldItalic.ttf | 3021 | 2469 | 528 |
 | ttf/SuharNaskh-Italic.ttf | 3021 | 2469 | 530 |
-| ttf/SuharNaskh-Light.ttf | 3021 | 2469 | 526 |
-| ttf/SuharNaskh-LightItalic.ttf | 3021 | 2469 | 525 |
+| ttf/SuharNaskh-Light.ttf | 3021 | 2469 | 523 |
+| ttf/SuharNaskh-LightItalic.ttf | 3021 | 2469 | 521 |
 | ttf/SuharNaskh-Medium.ttf | 3021 | 2469 | 534 |
 | ttf/SuharNaskh-MediumItalic.ttf | 3021 | 2469 | 526 |
 | ttf/SuharNaskh-Regular.ttf | 3021 | 2469 | 529 |
 | ttf/SuharNaskh-SemiBold.ttf | 3021 | 2469 | 543 |
-| ttf/SuharNaskh-SemiBoldItalic.ttf | 3021 | 2469 | 534 |
+| ttf/SuharNaskh-SemiBoldItalic.ttf | 3021 | 2469 | 535 |
 | ttf/SuharNaskhCaption-Bold.ttf | 3021 | 2469 | 569 |
 | ttf/SuharNaskhCaption-BoldItalic.ttf | 3021 | 2469 | 559 |
-| ttf/SuharNaskhCaption-Italic.ttf | 3021 | 2469 | 540 |
-| ttf/SuharNaskhCaption-Medium.ttf | 3021 | 2469 | 560 |
+| ttf/SuharNaskhCaption-Italic.ttf | 3021 | 2469 | 541 |
+| ttf/SuharNaskhCaption-Medium.ttf | 3021 | 2469 | 561 |
 | ttf/SuharNaskhCaption-MediumItalic.ttf | 3021 | 2469 | 552 |
-| ttf/SuharNaskhCaption-Regular.ttf | 3021 | 2469 | 543 |
+| ttf/SuharNaskhCaption-Regular.ttf | 3021 | 2469 | 545 |
 | ttf/SuharNaskhCaption-SemiBold.ttf | 3021 | 2469 | 564 |
 | ttf/SuharNaskhCaption-SemiBoldItalic.ttf | 3021 | 2469 | 550 |
 | ttf/SuharNaskhDisplay-Bold.ttf | 3021 | 2469 | 597 |
 | ttf/SuharNaskhDisplay-Medium.ttf | 3021 | 2469 | 591 |
 | ttf/SuharNaskhDisplay-Regular.ttf | 3021 | 2469 | 588 |
 | ttf/SuharNaskhDisplay-SemiBold.ttf | 3021 | 2469 | 570 |
-| ttf/SuharNerd-Black.ttf | 13616 | 13064 | 2790 |
+| ttf/SuharNerd-Black.ttf | 13616 | 13064 | 2789 |
 | ttf/SuharNerd-BlackItalic.ttf | 13616 | 13064 | 2783 |
-| ttf/SuharNerd-Bold.ttf | 13616 | 13064 | 2788 |
-| ttf/SuharNerd-BoldItalic.ttf | 13616 | 13064 | 2792 |
-| ttf/SuharNerd-ExtraBold.ttf | 13616 | 13064 | 2790 |
-| ttf/SuharNerd-ExtraBoldItalic.ttf | 13616 | 13064 | 2779 |
-| ttf/SuharNerd-Italic.ttf | 13616 | 13064 | 2769 |
-| ttf/SuharNerd-Light.ttf | 13616 | 13064 | 2766 |
-| ttf/SuharNerd-LightItalic.ttf | 13616 | 13064 | 2773 |
+| ttf/SuharNerd-Bold.ttf | 13616 | 13064 | 2786 |
+| ttf/SuharNerd-BoldItalic.ttf | 13616 | 13064 | 2790 |
+| ttf/SuharNerd-ExtraBold.ttf | 13616 | 13064 | 2789 |
+| ttf/SuharNerd-ExtraBoldItalic.ttf | 13616 | 13064 | 2780 |
+| ttf/SuharNerd-Italic.ttf | 13616 | 13064 | 2765 |
+| ttf/SuharNerd-Light.ttf | 13616 | 13064 | 2764 |
+| ttf/SuharNerd-LightItalic.ttf | 13616 | 13064 | 2767 |
 | ttf/SuharNerd-Medium.ttf | 13616 | 13064 | 2776 |
-| ttf/SuharNerd-MediumItalic.ttf | 13616 | 13064 | 2767 |
-| ttf/SuharNerd-Regular.ttf | 13616 | 13064 | 2765 |
+| ttf/SuharNerd-MediumItalic.ttf | 13616 | 13064 | 2769 |
+| ttf/SuharNerd-Regular.ttf | 13616 | 13064 | 2767 |
 | ttf/SuharNerd-SemiBold.ttf | 13616 | 13064 | 2791 |
-| ttf/SuharNerd-SemiBoldItalic.ttf | 13616 | 13064 | 2774 |
-| ttf/SuharNerdCondensed-Bold.ttf | 13616 | 13064 | 2767 |
-| ttf/SuharNerdCondensed-BoldItalic.ttf | 13616 | 13064 | 2768 |
-| ttf/SuharNerdCondensed-ExtraBold.ttf | 13616 | 13064 | 2768 |
-| ttf/SuharNerdCondensed-ExtraBoldItalic.ttf | 13616 | 13064 | 2762 |
-| ttf/SuharNerdCondensed-Italic.ttf | 13616 | 13064 | 2748 |
-| ttf/SuharNerdCondensed-Light.ttf | 13616 | 13064 | 2750 |
-| ttf/SuharNerdCondensed-LightItalic.ttf | 13616 | 13064 | 2754 |
-| ttf/SuharNerdCondensed-Medium.ttf | 13616 | 13064 | 2757 |
-| ttf/SuharNerdCondensed-MediumItalic.ttf | 13616 | 13064 | 2757 |
-| ttf/SuharNerdCondensed-Regular.ttf | 13616 | 13064 | 2749 |
-| ttf/SuharNerdCondensed-SemiBold.ttf | 13616 | 13064 | 2762 |
+| ttf/SuharNerd-SemiBoldItalic.ttf | 13616 | 13064 | 2776 |
+| ttf/SuharNerdCondensed-Bold.ttf | 13616 | 13064 | 2762 |
+| ttf/SuharNerdCondensed-BoldItalic.ttf | 13616 | 13064 | 2769 |
+| ttf/SuharNerdCondensed-ExtraBold.ttf | 13616 | 13064 | 2766 |
+| ttf/SuharNerdCondensed-ExtraBoldItalic.ttf | 13616 | 13064 | 2765 |
+| ttf/SuharNerdCondensed-Italic.ttf | 13616 | 13064 | 2749 |
+| ttf/SuharNerdCondensed-Light.ttf | 13616 | 13064 | 2747 |
+| ttf/SuharNerdCondensed-LightItalic.ttf | 13616 | 13064 | 2748 |
+| ttf/SuharNerdCondensed-Medium.ttf | 13616 | 13064 | 2758 |
+| ttf/SuharNerdCondensed-MediumItalic.ttf | 13616 | 13064 | 2758 |
+| ttf/SuharNerdCondensed-Regular.ttf | 13616 | 13064 | 2750 |
+| ttf/SuharNerdCondensed-SemiBold.ttf | 13616 | 13064 | 2763 |
 | ttf/SuharNerdCondensed-SemiBoldItalic.ttf | 13616 | 13064 | 2759 |
 | ttf/SuharNerdMono-Bold.ttf | 13632 | 13064 | 2699 |
 | ttf/SuharNerdMono-BoldItalic.ttf | 13632 | 13064 | 2706 |
@@ -8009,8 +8032,8 @@ Produced by `tools/validate.py` from the compiled files in `dist/`. Shaping uses
 | ttf/SuharTypewriter-BoldItalic.ttf | 3021 | 2469 | 596 |
 | ttf/SuharTypewriter-Italic.ttf | 3021 | 2469 | 575 |
 | ttf/SuharTypewriter-Regular.ttf | 3021 | 2469 | 584 |
-| variable/Suhar-Italic[opsz,wght].ttf | 3021 | 2469 | 1265 |
-| variable/SuharCondensed-Italic[opsz,wght].ttf | 3021 | 2469 | 1228 |
+| variable/Suhar-Italic[opsz,wght].ttf | 3021 | 2469 | 1264 |
+| variable/SuharCondensed-Italic[opsz,wght].ttf | 3021 | 2469 | 1226 |
 | variable/SuharCondensed[opsz,wght].ttf | 3021 | 2469 | 1204 |
 | variable/SuharMono-Italic[wght].ttf | 3037 | 2469 | 455 |
 | variable/SuharMono[wght].ttf | 3037 | 2469 | 443 |
@@ -8021,7 +8044,7 @@ Produced by `tools/validate.py` from the compiled files in `dist/`. Shaping uses
 | variable/SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf | 3021 | 2469 | 2349 |
 | variable/SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf | 3021 | 2469 | 2300 |
 | variable/SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf | 3021 | 2469 | 2276 |
-| variable/Suhar[opsz,wght].ttf | 3021 | 2469 | 1232 |
+| variable/Suhar[opsz,wght].ttf | 3021 | 2469 | 1234 |
 
 ## Proof images (reports/img)
 

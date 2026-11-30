@@ -118,6 +118,17 @@ I would rather list these here than have you find them in production.
 - The neighbour forms are judged by me from renderings. They are easy to switch off (`font-feature-settings:
   "calt" 0`).
 
+## Suhar on screen
+
+- The 2.9 changes follow measurements against one face, IBM Plex Sans Arabic, and my reading of side-by-side
+  renderings. They have not been seen on a phone or by another reader.
+- **Text set in Suhar reflows slightly**: the word space is narrower and some letters changed width. Check
+  tight buttons and labels in an existing app after updating.
+- Suhar Naskh keeps its medial م under the line and its tall teeth; only its Latin took the taller ascenders.
+  Suhar Mono is unchanged, so its Latin ascenders are lower than in Suhar.
+- In Bold, sequences of teeth (as in التغييرات) are still denser than in Plex.
+- The italics are still slanted forms with a few redrawn letters; Plex draws its italics.
+
 ## App fonts and Retro Nim UI
 
 - The app fonts are tested in Retro Nim UI on a Linux virtual display at its default size, and their shaping is

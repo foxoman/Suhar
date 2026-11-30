@@ -9,7 +9,7 @@ stories sail from. I started it as the interface font of [Retro Nim UI](https://
 and of my terminal editor ned, and it grew into a family for screens, bilingual signage and print.
 
 - Designer: Sultan Al Isaiee ([@foxoman](https://github.com/foxoman), <https://www.foxoman.net>)
-- Version 2.8 · SIL Open Font License 1.1
+- Version 2.9 · SIL Open Font License 1.1
 - Scripts: Latin (extended, Vietnamese, transliteration), Arabic (Arabic, Persian, Urdu, Kurdish, Pashto,
   Sindhi, Uyghur, Jawi, Quranic marks), Greek (monotonic and polytonic), Cyrillic, Hebrew with points
 - 2,469 characters in Suhar, 13,064 in the Nerd builds
@@ -115,6 +115,14 @@ text. `docs/images/sahafa-compare.png` shows one paragraph in Sahafa, Noto Naskh
   newspaper columns, the optical sizes, the grades, reversed text and the ink traps, with a list of what to
   look for. Print it at 100 % on your own printer; that is the test I cannot run.
 
+### Suhar on screen
+
+Suhar, the sans, is the interface face. In 2.9 I measured it against IBM Plex Sans Arabic, an open interface face
+of the same kind, and changed what the numbers showed: the loops of ص ط are as tall as a tooth, initial and medial م
+sit on the baseline with a full loop, the teeth are a little lower, the dots larger, the word space narrower, and
+the Latin ascenders stand above the capitals. The measurements are in
+[`reports/plex-comparison.md`](reports/plex-comparison.md). Nothing was copied from Plex.
+
 ### In an app (Retro Nim UI)
 
 For a program that embeds its font, and above all for a phone app, use the app fonts in `nim/fonts/app/`. They are
@@ -144,7 +152,8 @@ box; fully vowelled Arabic needs taller rows (`SuharVowelledAscent`, `SuharVowel
 - `site/index.html` is a one-page specimen with live size, weight, optical size and grade sliders, a newspaper
   column and the kashida switch. With GitHub Pages serving the repository it is at `/site/`.
 - `python tools/make_npm.py && cd build/npm/package && npm publish` publishes the web fonts as `@foxoman/suhar`
-  (one CSS file per family).
+  (one CSS file per family). `suhar-split.css` and `suhar-sahafa-split.css` load one small file per script, chosen by the
+  browser with `unicode-range`.
 - [`docs/Suhar-specimen.pdf`](docs/Suhar-specimen.pdf) is a four-page specimen for printers and publishers.
 - `reports/fontbakery.md` is what Fontbakery's universal checks say about one font of each family.
 
@@ -252,7 +261,7 @@ python tools/make_docs.py                             # coverage tables, specime
 
 ## Checked, and not checked
 
-Each release runs 3,140 automatic checks on the built files: naming, metrics, hinting, shaping in every
+Each release runs 3,160 automatic checks on the built files: naming, metrics, hinting, shaping in every
 script, mark placement, kerning, the space between words in every style (`reports/word-spacing.md`), the Mono grid, the pixel fonts, the variable fonts, and loading in Retro Nim
 UI. The report is `reports/validation.md`.
 
