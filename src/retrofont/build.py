@@ -48,6 +48,24 @@ def _sans_latmap(y):
     return y if (y <= 520 or y > 712) else 520 + (y - 520) * (730 - 520) / (700 - 520)
 
 
+def meem_on_baseline(k, h=225.0, hm=205.0):
+    """initial and medial meem sit on the baseline, as in other interface faces; the loop no longer hangs under the line"""
+    return {
+        'meem.init': dict(spec=f"z 235,k+{h} ~117.5,k+{h} 117.5,k+{h / 2} ~117.5,k 235,k ~352.5,k 352.5,k+{h / 2} ~352.5,k+{h}; 235,k 0,k", dy=k + 35.0 - (225.0 - h), bdy=80.0 + k),
+        'meem.medi': dict(spec=f"z 190,k+{hm} ~77.5,k+{hm} 77.5,k+{hm / 2} ~77.5,k 190,k ~302.5,k 302.5,k+{hm / 2} ~302.5,k+{hm}; 380,k 0,k", aw=380, dy=hm, bdy=hm),
+    }
+
+
+def expand(st, e):
+    """expansion axis: wider letters and looser spacing, for readers who are helped by them and for signs read from far"""
+    if e:
+        st.arx *= 1 + 0.14 * e
+        st.xs *= 1 + 0.10 * e
+        st.sbs *= 1 + 0.30 * e
+        st.spacef = getattr(st, 'spacef', 1.0) * (1 + 0.16 * e)
+    return st
+
+
 def screen_tuning(st, latin_only=False):
     """Suhar for interfaces (2.9), after measuring it against IBM Plex Sans Arabic: larger loops for sad, tah and meem,
     lower teeth, larger dots, a narrower word space, taller Latin ascenders."""
@@ -56,14 +74,10 @@ def screen_tuning(st, latin_only=False):
         return st
     k = st.ns['k']
     st.npar = dict(getattr(st, 'npar', None) or {}, rmap={
-        'sad': _stretch(k, 262.0, 286.0), 'tah': _stretch(k, 262.0, 286.0), 'meem': _stretch(k, 215.0 + k, 215.0 + k + 34.0, cap=900.0),
+        'sad': _stretch(k, 262.0, 296.0), 'tah': _stretch(k, 262.0, 296.0), 'meem': _stretch(k, 215.0 + k, 215.0 + k + 34.0, cap=900.0),
         'beh': _stretch(k, 335.0, 310.0, cap=900.0), 'seen': _stretch(k, 290.0, 270.0, cap=900.0)})
-    # initial and medial meem sit on the baseline, as in other interface faces; the loop no longer hangs under the line
-    st.altspec = {
-        'meem.init': dict(spec="z 235,k+225 ~117.5,k+225 117.5,k+112.5 ~117.5,k 235,k ~352.5,k 352.5,k+112.5 ~352.5,k+225; 235,k 0,k", dy=k + 35.0, bdy=80.0 + k),
-        'meem.medi': dict(spec="z 190,k+205 ~77.5,k+205 77.5,k+102.5 ~77.5,k 190,k ~302.5,k 302.5,k+102.5 ~302.5,k+205; 380,k 0,k", aw=380, dy=205.0, bdy=205.0),
-    }
-    st.ns['q'] = st.ns['q'] * 1.08
+    st.altspec = meem_on_baseline(k)
+    st.ns['q'] = st.ns['q'] * 1.18
     st.spacef = getattr(st, 'spacef', 1.0) * 0.92
     st.ar_tight = 26 if st.spacef > 0.9 else 20
     return st
@@ -88,6 +102,9 @@ def _mkstyle(fam, wght, italic, opsz=0.0, compat=False, grade=0.0, contrast=0.0)
         st.display = fam == 'NaskhD'
         return st
     st = Style(fam, wght, italic, opsz, compat)
+    if fam == 'Mono':                  # the same meem and the larger dots as the sans; the cell is unchanged
+        st.altspec = meem_on_baseline(st.ns['k'], 172.0, 172.0)
+        st.ns['q'] = st.ns['q'] * 1.12
     return screen_tuning(st) if fam == 'Sans' else st
 
 
@@ -314,28 +331,31 @@ GRAD_FAMS = ('Sahafa', 'SahafaH', 'Naskh')
 
 
 PEN_FAMS = ('Sahafa', 'SahafaH', 'Naskh')            # families with a tatweel axis and a contrast axis
+XPND_FAMS = ('Sans', 'Sahafa', 'SahafaH', 'Naskh')   # families with an expansion axis
 TATWEEL = 140                                        # units added to every join at TATW 100
 
 
 def vf_masters(fam):
     """(weight, optical size parameter, optical size in points, grade, tatweel 0/1, contrast -1/0/1) of every master"""
     opszs = [(-1, 8), (0, 14), (1, 72)] if fam in OPSZ_FAMS else [(0, 14)]
-    ms = [(w, oz, ozv, 0, 0, 0) for w in (400, 700) for oz, ozv in opszs]
+    ms = [(w, oz, ozv, 0, 0, 0, 0) for w in (400, 700) for oz, ozv in opszs]
     if fam in GRAD_FAMS:
-        ms += [(w, 0, 14, g, 0, 0) for w in (400, 700) for g in (-1, 1)]
+        ms += [(w, 0, 14, g, 0, 0, 0) for w in (400, 700) for g in (-1, 1)]
     if fam in PEN_FAMS:
-        ms += [(w, 0, 14, 0, 1, 0) for w in (400, 700)]
-        ms += [(w, 0, 14, 0, 0, c) for w in (400, 700) for c in (-1, 1)]
+        ms += [(w, 0, 14, 0, 1, 0, 0) for w in (400, 700)]
+        ms += [(w, 0, 14, 0, 0, c, 0) for w in (400, 700) for c in (-1, 1)]
+    if fam in XPND_FAMS:
+        ms += [(w, 0, 14, 0, 0, 0, 1) for w in (400, 700)]
     return ms
 
 
 def vf_style(fam, m, italic, compat=True):
-    w, oz, ozv, g, tw, c = m
-    return mkstyle(fam, w, italic, oz, compat=compat, grade=g, tatw=(TATWEEL * tw if fam in PEN_FAMS else None), contrast=c)
+    w, oz, ozv, g, tw, c, xp = m
+    return expand(mkstyle(fam, w, italic, oz, compat=compat, grade=g, tatw=(TATWEEL * tw if fam in PEN_FAMS else None), contrast=c), xp)
 
 
 def vf_axes(fam):
-    return '[' + ','.join((['CTRS'] if fam in PEN_FAMS else []) + (['GRAD'] if fam in GRAD_FAMS else []) + (['TATW'] if fam in PEN_FAMS else []) +
+    return '[' + ','.join((['CTRS'] if fam in PEN_FAMS else []) + (['GRAD'] if fam in GRAD_FAMS else []) + (['TATW'] if fam in PEN_FAMS else []) + (['XPND'] if fam in XPND_FAMS else []) +
                           (['opsz'] if fam in OPSZ_FAMS else []) + ['wght']) + ']'
 
 
@@ -423,13 +443,17 @@ def build_variable(fam, italic, out, save_sources=True):
         a = AxisDescriptor()
         a.name, a.tag, a.minimum, a.default, a.maximum = 'Contrast', 'CTRS', -50, 0, 50
         doc.addAxis(a)
+    if fam in XPND_FAMS:
+        a = AxisDescriptor()
+        a.name, a.tag, a.minimum, a.default, a.maximum = 'Expansion', 'XPND', 0, 0, 100
+        doc.addAxis(a)
     src_dir = os.path.join(out, 'sources', 'masters')
     os.makedirs(src_dir, exist_ok=True)
     it = 'Italic' if italic else ''
     trapped, trap_ok = trap_match(fam, italic)
     base = {}
     for _m in vf_masters(fam):
-        wght, oz, ozv, grade, tw, ctr = _m
+        wght, oz, ozv, grade, tw, ctr, xp = _m
         if True:
             st = vf_style(fam, _m, italic)
             up = None
@@ -442,19 +466,19 @@ def build_variable(fam, italic, out, save_sources=True):
             if grade:
                 keep_advances(gl, base[wght][0])
                 kerning, groups = base[wght][1], base[wght][2]
-            elif oz == 0 and not tw and not ctr:
+            elif oz == 0 and not tw and not ctr and not xp:
                 base[wght] = (gl, kerning, groups)
             wn = 'Regular' if wght == 400 else 'Bold'
             sname = (wn + (' ' + it if it else '')).replace('Regular Italic', 'Italic')
             ufo = make_ufo(st, gl, family, make_features(gl, display=getattr(st, 'display', False), naskh=getattr(st, 'naskh', False), sahafa=bool(getattr(st, 'sahafa', None))), kerning, groups, style_name=sname)
-            tag = f"{family.replace(' ', '')}-{wn}{it}" + (f"-opsz{ozv}" if fam in OPSZ_FAMS else '') + (f"-grade{grade}" if grade else '') + ('-tatweel' if tw else '') + (f"-contrast{ctr}" if ctr else '')
+            tag = f"{family.replace(' ', '')}-{wn}{it}" + (f"-opsz{ozv}" if fam in OPSZ_FAMS else '') + (f"-grade{grade}" if grade else '') + ('-tatweel' if tw else '') + (f"-contrast{ctr}" if ctr else '') + ('-expanded' if xp else '')
             s = SourceDescriptor()
             s.font = ufo
             s.name = tag
             s.familyName = family
             s.styleName = sname
             s.location = {'Weight': wght, **({'Optical Size': ozv} if fam in OPSZ_FAMS else {}), **({'Grade': 50 * grade} if fam in GRAD_FAMS else {}),
-                          **({'Tatweel': 100 * tw, 'Contrast': 50 * ctr} if fam in PEN_FAMS else {})}
+                          **({'Tatweel': 100 * tw, 'Contrast': 50 * ctr} if fam in PEN_FAMS else {}), **({'Expansion': 100 * xp} if fam in XPND_FAMS else {})}
             if save_sources:
                 p = os.path.join(src_dir, tag + '.ufoz')
                 if os.path.exists(p):
@@ -467,7 +491,7 @@ def build_variable(fam, italic, out, save_sources=True):
         sname = (wn + (' ' + it if it else '')).replace('Regular Italic', 'Italic')
         i.familyName, i.styleName = family, sname
         i.location = {'Weight': wght, **({'Optical Size': 14} if fam in OPSZ_FAMS else {}), **({'Grade': 0} if fam in GRAD_FAMS else {}),
-                      **({'Tatweel': 0, 'Contrast': 0} if fam in PEN_FAMS else {})}
+                      **({'Tatweel': 0, 'Contrast': 0} if fam in PEN_FAMS else {}), **({'Expansion': 0} if fam in XPND_FAMS else {})}
         doc.addInstance(i)
     dropped = []
     for attempt in range(4):

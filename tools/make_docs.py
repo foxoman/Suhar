@@ -133,8 +133,8 @@ for sn, w, st in styles:
 for _fam, _stem in (('Suhar Sahafa', 'SuharSahafa'), ('Suhar Sahafa Headline', 'SuharSahafaHeadline')):
     for _sn, _w, _it in (('Regular', 400, 'normal'), ('Bold', 700, 'normal'), ('Italic', 400, 'italic')):
         faces += f"@font-face{{font-family:'{_fam}';src:url('../dist/woff2/{_stem}-{_sn}.woff2') format('woff2');font-weight:{_w};font-style:{_it}}}\n"
-faces += ("@font-face{font-family:'Suhar VF';src:url('../dist/variable/Suhar[opsz,wght].woff2') format('woff2');font-weight:400 700;font-style:normal}\n"
-          "@font-face{font-family:'Suhar VF';src:url('../dist/variable/Suhar-Italic[opsz,wght].woff2') format('woff2');font-weight:400 700;font-style:italic}\n")
+faces += ("@font-face{font-family:'Suhar VF';src:url('../dist/variable/Suhar[XPND,opsz,wght].woff2') format('woff2');font-weight:400 700;font-style:normal}\n"
+          "@font-face{font-family:'Suhar VF';src:url('../dist/variable/Suhar-Italic[XPND,opsz,wght].woff2') format('woff2');font-weight:400 700;font-style:italic}\n")
 EN = ("Suhar (صُحار) is one of the oldest ports of Oman. For centuries its harbour linked Arabia with India, East Africa and China, "
       "and sailors told the tales of Sindbad the Sailor about voyages that began here. Today the city is known for Sohar Fort, "
       "the corniche, the Friday souq and a modern port that handles more than 60 million tonnes of cargo a year.")

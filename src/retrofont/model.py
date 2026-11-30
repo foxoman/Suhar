@@ -72,7 +72,7 @@ class Style:
             a *= 0.97
         self.a, self.hb, self.sbs, self.sba, self.xs = a, hb, sbs, sba, xs
         self.o = 10.0
-        self.dt = a * 1.16
+        self.dt = a * 1.25             # dot of i, full stop, colon (larger since 2.10: dots carry small text)
         self.tan = math.tan(math.radians(ITALIC_DEG)) if italic else 0.0
         self.pen = E.Pen(a, hb)
         r = (a + hb) / 2
@@ -99,7 +99,7 @@ class Style:
         self.apen = E.Pen(ra_ * lerp(1.36, 1.40, ta_), ra_ * lerp(0.50, 0.56, ta_), 62.0)
         self.ra = self.apen.extent()[1]
         self.ns['k'] = self.ra
-        self.ns['q'] = self.ra * lerp(1.02, 0.86, t)
+        self.ns['q'] = self.ra * lerp(1.12, 0.95, t)
         _c = getattr(self, 'contrast', 0.0)
         if _c:                  # contrast axis: thin strokes thicker (-) or finer (+), the heavy strokes about the same
             self.apen = E.Pen(ra_ * (lerp(1.36, 1.40, ta_) + 0.04 * _c), ra_ * (lerp(0.50, 0.56, ta_) - 0.11 * _c), 62.0)
@@ -112,7 +112,7 @@ class Style:
             self.apen = E.Pen(ra_ * (lerp(1.36, 1.40, ta_) + c[0] * k), ra_ * (lerp(0.50, 0.56, ta_) + c[1] * k), 62.0)
             self.ra = self.apen.extent()[1]
             self.ns['k'] = self.ra
-            self.ns['q'] = self.ra * lerp(1.02, 0.86, t) * (1 + c[2] * k)
+            self.ns['q'] = self.ra * lerp(1.12, 0.95, t) * (1 + c[2] * k)
             self.markgap = c[3] * k
         return self
 

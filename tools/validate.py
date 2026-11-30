@@ -555,7 +555,7 @@ check('naskh', 'kaf top stays inside the ascender and ends in a point, not a fla
 g = names(naskh, 'لمح', features={'dlig': True})
 check('naskh', 'dlig: lam standing on meem (لمح)', 'lam_meem.init' in g, g)
 check('naskh', 'Naskh draws its own meem and yeh', bounds(FN, 'uni0645') != bounds(F, 'uni0645') and bounds(FN, 'uni064A') != bounds(F, 'uni064A'))
-for vf_ in ('SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf', 'SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf', 'SuharNaskhDisplay[wght].ttf'):
+for vf_ in ('SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', 'SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', 'SuharNaskhDisplay[wght].ttf'):
     pv = os.path.join(DIST, 'variable', vf_)
     okv = os.path.exists(pv)
     if okv:
@@ -675,12 +675,12 @@ for ps, fam in (('SuharSahafa', 'Suhar Sahafa'), ('SuharSahafaHeadline', 'Suhar 
             fi_ = TTFont(p); n = fi_['name']
             ok_ = (n.getDebugName(16) or n.getDebugName(1)) == fam and (n.getDebugName(17) or n.getDebugName(2)) == st and fi_['post'].italicAngle != 0 and 'fpgm' in fi_
         check('sahafa', f'{fam} {st}: present, italic angle set, hinted', ok_)
-    for vf_ in (f'{ps}[CTRS,GRAD,TATW,opsz,wght].ttf', f'{ps}-Italic[CTRS,GRAD,TATW,opsz,wght].ttf'):
+    for vf_ in (f'{ps}[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', f'{ps}-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf'):
         p = os.path.join(DIST, 'variable', vf_)
         ok_ = os.path.exists(p)
         if ok_:
             fv_ = TTFont(p)
-            ok_ = 'fvar' in fv_ and sorted((a.axisTag, a.minValue, a.maxValue) for a in fv_['fvar'].axes) == [('CTRS', -50, 50), ('GRAD', -50, 50), ('TATW', 0, 100), ('opsz', 8, 72), ('wght', 400, 700)] and len(fv_.getGlyphOrder()) == len(SAH[ps, 'Regular'].getGlyphOrder())
+            ok_ = 'fvar' in fv_ and sorted((a.axisTag, a.minValue, a.maxValue) for a in fv_['fvar'].axes) == [('CTRS', -50, 50), ('GRAD', -50, 50), ('TATW', 0, 100), ('XPND', 0, 100), ('opsz', 8, 72), ('wght', 400, 700)] and len(fv_.getGlyphOrder()) == len(SAH[ps, 'Regular'].getGlyphOrder())
         check('sahafa', f'{vf_}: weight, optical size, grade, tatweel and contrast axes, no glyph dropped', ok_)
 if SAH:
     sys.path.insert(0, os.path.join(ROOT, 'src'))
@@ -713,8 +713,8 @@ if SAH:
         pass
     tj_ = os.path.join(DIST, 'variable', 'ink-traps.json')
     rec_ = json.load(open(tj_)) if os.path.exists(tj_) else {}
-    for v_ in ('SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf', 'SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].ttf', 'SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].ttf', 'SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf'):
-        check('sahafa', f"{v_}: ink traps in the glyphs whose sixteen masters match (more than 40)", rec_.get(v_, 0) > 40, rec_.get(v_))
+    for v_ in ('SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', 'SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', 'SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', 'SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf'):
+        check('sahafa', f"{v_}: ink traps in the glyphs whose eighteen masters match (more than 40)", rec_.get(v_, 0) > 40, rec_.get(v_))
     for ps_, fam_ in (('SuharNerdSahafa', 'Suhar Nerd Sahafa'), ('SuharNerdSahafaHeadline', 'Suhar Nerd Sahafa Headline')):
         for st_ in ('Regular', 'Italic', 'Medium', 'Medium Italic', 'SemiBold', 'SemiBold Italic', 'Bold', 'Bold Italic'):
             p = os.path.join(DIST, 'ttf', f"{ps_}-{st_.replace(' ', '')}.ttf")
@@ -729,7 +729,7 @@ if SAH:
     from fontTools.varLib import instancer as _I
     def _inst(vf, **loc):
         return _I.instantiateVariableFont(TTFont(os.path.join(DIST, 'variable', vf)), loc)
-    for vf_ in ('SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf', 'SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf'):
+    for vf_ in ('SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', 'SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf'):
         d0, gm, gp = _inst(vf_, wght=400, opsz=14, GRAD=0), _inst(vf_, wght=400, opsz=14, GRAD=-50), _inst(vf_, wght=400, opsz=14, GRAD=50)
         nd = [n for n in d0.getGlyphOrder() if not (d0['hmtx'][n][0] == gm['hmtx'][n][0] == gp['hmtx'][n][0])]
         k0, km, kp = (bounds(x, 'uni0640')[3] - bounds(x, 'uni0640')[1] for x in (d0, gm, gp))
@@ -738,14 +738,14 @@ if SAH:
         t8, t14, t72 = (stem_at(x, 'uni0644.init', 350) for x in (o8, d0, o72))
         check('optical', f'{vf_}: thin strokes thicker in the caption size and finer in the display size', t8 > t14 + 2 and t72 < t14 - 2, (round(t8), round(t14), round(t72)))
         check('optical', f'{vf_}: the caption size is set looser than the display size', o8['hmtx']['uni0628'][0] > o72['hmtx']['uni0628'][0] + 15, (o8['hmtx']['uni0628'][0], o72['hmtx']['uni0628'][0]))
-    for vf_ in ('SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf', 'SuharNaskh-Italic[CTRS,GRAD,TATW,opsz,wght].ttf'):
+    for vf_ in ('SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', 'SuharNaskh-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf'):
         fv_ = TTFont(os.path.join(DIST, 'variable', vf_))
         o8, o72 = _inst(vf_, wght=400, opsz=8, GRAD=0), _inst(vf_, wght=400, opsz=72, GRAD=0)
         d0, gm, gp = _inst(vf_, wght=400, opsz=14, GRAD=0), _inst(vf_, wght=400, opsz=14, GRAD=-50), _inst(vf_, wght=400, opsz=14, GRAD=50)
         nd = [n for n in d0.getGlyphOrder() if not (d0['hmtx'][n][0] == gm['hmtx'][n][0] == gp['hmtx'][n][0])]
         check('optical', f'{vf_}: a grade changes no advance width', not nd, len(nd))
         t8, t72 = stem_at(o8, 'uni0644.init', 400), stem_at(o72, 'uni0644.init', 400)
-        check('optical', f'{vf_}: optical size axis 8-72, thin strokes thicker at 8 than at 72', sorted(a.axisTag for a in fv_['fvar'].axes) == ['CTRS', 'GRAD', 'TATW', 'opsz', 'wght'] and t8 > t72 + 3, (round(t8), round(t72)))
+        check('optical', f'{vf_}: optical size axis 8-72, thin strokes thicker at 8 than at 72', sorted(a.axisTag for a in fv_['fvar'].axes) == ['CTRS', 'GRAD', 'TATW', 'XPND', 'opsz', 'wght'] and t8 > t72 + 3, (round(t8), round(t72)))
     for lab_, rr_ in (('Sahafa', rs_), ('Naskh', naskh), ('Naskh Display', disp)):
         g1, g0 = names(rr_, 'بر'), names(rr_, 'بر', features={'calt': False})
         check('neighbour', f'{lab_}: a tooth before final reh takes the narrow form and the reh starts at once (calt)', all(x.endswith('.r') for x in g1) and not any(x.endswith('.r') for x in g0), (g1, g0))
@@ -829,7 +829,7 @@ if SAH:
 
 # ---- 2.7: tatweel and contrast axes, stylistic sets, more weights ----
 if SAH:
-    for vf_ in ('SuharSahafa[CTRS,GRAD,TATW,opsz,wght].ttf', 'SuharNaskh[CTRS,GRAD,TATW,opsz,wght].ttf', 'SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,opsz,wght].ttf'):
+    for vf_ in ('SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', 'SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', 'SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf'):
         pin = dict(wght=400, opsz=14, GRAD=0, TATW=0, CTRS=0)
         d0, t1 = _inst(vf_, **pin), _inst(vf_, **{**pin, 'TATW': 100})
         a0, a1 = d0['hmtx']['uni0628.init'][0], t1['hmtx']['uni0628.init'][0]
@@ -917,6 +917,32 @@ check('interface', 'Suhar Naskh keeps its medial meem under the line (the change
 check('interface', 'Suhar Mono is unchanged in height (l is as tall as the capitals)', abs(bounds(FM, 'l')[3] - bounds(FM, 'H')[3]) <= 12, (bounds(FM, 'l')[3], bounds(FM, 'H')[3]))
 g_ = shape(reg, 'مَمْ')
 check('interface', 'Suhar: marks stand over the raised meem (fatha above the loop)', [x for x in g_ if x[0] == 'uni064E'][0][3] > 300, g_)
+
+# ---- 2.10: larger dots, meem on the baseline in Mono, expansion axis ----
+for fn_, dmin_, pmin_ in (('Suhar-Regular', 134, 108), ('SuharCondensed-Regular', 120, 78), ('SuharMono-Regular', 126, 134), ('SuharNaskh-Regular', 126, 108), ('SuharSahafa-Regular', 115, 125), ('SuharSahafaHeadline-Regular', 105, 110)):
+    fs_ = TTFont(os.path.join(DIST, 'ttf', fn_ + '.ttf'))
+    d_, p_ = bounds(fs_, 'uni0660'), bounds(fs_, 'period')
+    check('dots', f'{fn_}: the Arabic dot is at least {dmin_} units wide and the full stop at least {pmin_}', d_[2] - d_[0] >= dmin_ and p_[2] - p_[0] >= pmin_, (d_[2] - d_[0], p_[2] - p_[0]))
+for fn_ in ('SuharMono-Regular', 'SuharMono-Bold', 'SuharMono-Italic'):
+    fs_ = TTFont(os.path.join(DIST, 'ttf', fn_ + '.ttf'))
+    mm_, mi_ = bounds(fs_, 'uni0645.medi'), bounds(fs_, 'uni0645.init')
+    check('dots', f'{fn_}: initial and medial meem sit on the baseline, inside the cell, lower than a tooth of beh', mm_[1] >= -2 and mi_[1] >= -2 and mi_[3] < bounds(fs_, 'uni0628.init')[3] - 30 and
+          fs_['hmtx']['uni0645.medi'][0] == fs_['hmtx']['n'][0] == fs_['hmtx']['uni0645.init'][0], (mm_, mi_))
+check('dots', 'Suhar: the loop of sad is at least 415 units tall', bounds(F, 'uni0635.init')[3] >= 415, bounds(F, 'uni0635.init'))
+from fontTools.varLib import instancer as _I2
+for vf_, pin_ in (('Suhar[XPND,opsz,wght].ttf', dict(wght=400, opsz=14)), ('Suhar-Italic[XPND,opsz,wght].ttf', dict(wght=700, opsz=14)),
+                  ('SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', dict(wght=400, opsz=14, GRAD=0, TATW=0, CTRS=0)),
+                  ('SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', dict(wght=400, opsz=14, GRAD=0, TATW=0, CTRS=0)),
+                  ('SuharSahafaHeadline-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].ttf', dict(wght=700, opsz=14, GRAD=0, TATW=0, CTRS=0))):
+    pth_ = os.path.join(DIST, 'variable', vf_)
+    x0_, x1_ = (_I2.instantiateVariableFont(TTFont(pth_), {**pin_, 'XPND': v_}) for v_ in (0, 100))
+    r_ = lambda g_: x1_['hmtx'][g_][0] / x0_['hmtx'][g_][0]
+    sw_ = x1_['hmtx']['uni0640'][1]
+    check('expansion', f'{vf_}: at XPND 100 the space, n and beh are 6 to 22 per cent wider, the stroke weight is unchanged and a join still reaches both edges of the tatweel',
+          all(1.06 <= r_(g_) <= 1.22 for g_ in ('space', 'n', 'uni0628', 'uni0633.medi')) and abs((bounds(x1_, 'uni0640')[3] - bounds(x1_, 'uni0640')[1]) - (bounds(x0_, 'uni0640')[3] - bounds(x0_, 'uni0640')[1])) <= 2
+          and bounds(x1_, 'uni0640')[0] <= 0 and bounds(x1_, 'uni0640')[2] >= x1_['hmtx']['uni0640'][0], [round(r_(g_), 3) for g_ in ('space', 'n', 'uni0628', 'uni0633.medi')])
+    check('expansion', f'{vf_}: XPND runs 0 to 100 and is 0 by default', [(a.minValue, a.defaultValue, a.maxValue) for a in TTFont(pth_)['fvar'].axes if a.axisTag == 'XPND'] == [(0, 0, 100)])
+check('expansion', 'Suhar Condensed, Suhar Mono and Suhar Naskh Display have no expansion axis', all('XPND' not in os.path.basename(v_) for v_ in glob.glob(os.path.join(DIST, 'variable', '*')) if any(k_ in os.path.basename(v_) for k_ in ('Condensed', 'Mono', 'Display'))))
 
 # ---- word spacing in every proportional static font ----
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

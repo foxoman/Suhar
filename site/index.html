@@ -2,13 +2,13 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Suhar — a typeface family for Arabic and Latin</title>
 <style>
-@font-face{font-family:"Suhar";src:url("../dist/variable/Suhar[opsz,wght].woff2") format("woff2");font-weight:400 700}
-@font-face{font-family:"Suhar";src:url("../dist/variable/Suhar-Italic[opsz,wght].woff2") format("woff2");font-weight:400 700;font-style:italic}
-@font-face{font-family:"Suhar Naskh";src:url("../dist/variable/SuharNaskh[CTRS,GRAD,TATW,opsz,wght].woff2") format("woff2");font-weight:400 700}
+@font-face{font-family:"Suhar";src:url("../dist/variable/Suhar[XPND,opsz,wght].woff2") format("woff2");font-weight:400 700}
+@font-face{font-family:"Suhar";src:url("../dist/variable/Suhar-Italic[XPND,opsz,wght].woff2") format("woff2");font-weight:400 700;font-style:italic}
+@font-face{font-family:"Suhar Naskh";src:url("../dist/variable/SuharNaskh[CTRS,GRAD,TATW,XPND,opsz,wght].woff2") format("woff2");font-weight:400 700}
 @font-face{font-family:"Suhar Naskh Display";src:url("../dist/variable/SuharNaskhDisplay[wght].woff2") format("woff2");font-weight:400 700}
-@font-face{font-family:"Suhar Sahafa";src:url("../dist/variable/SuharSahafa[CTRS,GRAD,TATW,opsz,wght].woff2") format("woff2");font-weight:400 700}
-@font-face{font-family:"Suhar Sahafa";src:url("../dist/variable/SuharSahafa-Italic[CTRS,GRAD,TATW,opsz,wght].woff2") format("woff2");font-weight:400 700;font-style:italic}
-@font-face{font-family:"Suhar Sahafa Headline";src:url("../dist/variable/SuharSahafaHeadline[CTRS,GRAD,TATW,opsz,wght].woff2") format("woff2");font-weight:400 700}
+@font-face{font-family:"Suhar Sahafa";src:url("../dist/variable/SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].woff2") format("woff2");font-weight:400 700}
+@font-face{font-family:"Suhar Sahafa";src:url("../dist/variable/SuharSahafa-Italic[CTRS,GRAD,TATW,XPND,opsz,wght].woff2") format("woff2");font-weight:400 700;font-style:italic}
+@font-face{font-family:"Suhar Sahafa Headline";src:url("../dist/variable/SuharSahafaHeadline[CTRS,GRAD,TATW,XPND,opsz,wght].woff2") format("woff2");font-weight:400 700}
 @font-face{font-family:"Suhar Condensed";src:url("../dist/variable/SuharCondensed[opsz,wght].woff2") format("woff2");font-weight:400 700}
 @font-face{font-family:"Suhar Mono";src:url("../dist/variable/SuharMono[wght].woff2") format("woff2");font-weight:400 700}
 @font-face{font-family:"Suhar Typewriter";src:url("../dist/woff2/SuharTypewriter-Regular.woff2") format("woff2");font-weight:400}
@@ -45,6 +45,7 @@ footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);color:v
 <label>Grade <input id="grad" type="range" min="-50" max="50" value="0"><output id="ograd"></output></label>
 <label>Tatweel <input id="tatw" type="range" min="0" max="100" value="0"><output id="otatw"></output></label>
 <label>Contrast <input id="ctrs" type="range" min="-50" max="50" value="0"><output id="octrs"></output></label>
+<label>Expansion <input id="xpnd" type="range" min="0" max="100" value="0"><output id="oxpnd"></output></label>
 <label><input id="auto" type="checkbox" checked> optical size follows the size</label></div>
 <div id="sample" contenteditable="true" dir="auto" spellcheck="false">ميناء صحار يسجل رقما قياسيا — Sohar Port sets a new record</div></div>
 
@@ -70,7 +71,7 @@ footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);color:v
 
 <h2>Use it on a page</h2>
 <pre>@font-face { font-family: "Suhar Sahafa";
-  src: url("SuharSahafa[CTRS,GRAD,TATW,opsz,wght].woff2") format("woff2");
+  src: url("SuharSahafa[CTRS,GRAD,TATW,XPND,opsz,wght].woff2") format("woff2");
   font-weight: 400 700; }
 article    { font-family: "Suhar Sahafa", serif; }
 article h1 { font-family: "Suhar Sahafa Headline", serif; font-weight: 700; }
@@ -88,10 +89,10 @@ Files: <a href="../dist/">dist/</a> · <a href="../docs/Suhar-specimen.pdf">spec
     var size=+$('size').value; if($('auto').checked) $('opsz').value=Math.max(8,Math.min(72,Math.round(size*0.75)));
     s.style.fontFamily='"'+$('fam').value+'"';s.style.fontSize=size+'px';s.style.lineHeight=size>60?1.2:1.5;
     s.style.fontWeight=$('wght').value;s.style.fontOpticalSizing='none';
-    s.style.fontVariationSettings='"opsz" '+$('opsz').value+', "GRAD" '+$('grad').value+', "TATW" '+$('tatw').value+', "CTRS" '+$('ctrs').value;
+    s.style.fontVariationSettings='"opsz" '+$('opsz').value+', "GRAD" '+$('grad').value+', "TATW" '+$('tatw').value+', "CTRS" '+$('ctrs').value+', "XPND" '+$('xpnd').value;$('oxpnd').textContent=$('xpnd').value;
     $('osize').textContent=size+'px';$('owght').textContent=$('wght').value;$('oopsz').textContent=$('opsz').value;$('ograd').textContent=$('grad').value;$('otatw').textContent=$('tatw').value;$('octrs').textContent=$('ctrs').value;
   }
-  ['fam','size','wght','opsz','grad','tatw','ctrs','auto'].forEach(function(i){$(i).addEventListener('input',upd);});upd();
+  ['fam','size','wght','opsz','grad','tatw','ctrs','xpnd','auto'].forEach(function(i){$(i).addEventListener('input',upd);});upd();
   var arp=$('arp');
   function col(){
     document.querySelectorAll('.news').forEach(function(n){n.style.fontVariationSettings='"GRAD" '+$('paper').value+', "TATW" '+$('coltw').value;n.style.fontFeatureSettings=$('nb').checked?'normal':'"calt" 0';});

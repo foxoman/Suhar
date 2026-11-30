@@ -333,7 +333,7 @@ def style(wght=400, cut='text', italic=False, compat=False, opsz=0.0, grade=0.0,
     st.apen = E.Pen(ra_ * pa, ra_ * pb, 62.0)
     st.ra = st.apen.extent()[1]
     st.ns['k'] = st.ra
-    st.ns['q'] = st.ra * lerp(1.06, 0.9, t) * (1 + (0.14 if opsz < 0 else -0.04) * ok_)
+    st.ns['q'] = st.ra * lerp(1.13, 0.95, t) * (1 + (0.14 if opsz < 0 else -0.04) * ok_)
     st.npar = dict(low=0.16, high=0.03, K=0.56, taper=0.62, top=0.6, foot=0.8, swing=0.0, ymap=_armap(st.ra), traps=0.42, deep=1.10, post=_post(st.ra))
     if typ:
         st.npar.update(taper=1.0, top=1.0, foot=1.0, traps=0.0, fillet=0.5)
@@ -358,7 +358,7 @@ def style(wght=400, cut='text', italic=False, compat=False, opsz=0.0, grade=0.0,
     a, hb = st.ra, st.ra * (0.56 if head else 0.92 if typ else 0.66) * (1 - 0.14 * contrast)
     st.pen = E.Pen(a, hb)
     st.a, st.hb = a, hb
-    st.dt = a * 1.16
+    st.dt = a * 1.25
     st.ns.update(a=a, hb=hb, b=hb, dt=st.dt, x=520 - hb, c=700 - hb, d=-200 + hb,
                  bo=hb - st.ns['o'], xo=520 - hb + st.ns['o'], co=700 - hb + st.ns['o'], do=-200 + hb - st.ns['o'])
     st.latalt = LATIN
