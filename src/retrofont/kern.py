@@ -237,7 +237,7 @@ def arabic_tails(glyphs):
     return out
 
 
-def arabic_word_space(glyphs):
+def arabic_word_space(glyphs, tight=None):
     """Kerning between a word-final letter and the space.  A letter whose body sits to the right of a tail under the
     line (reh, zain, waw, final meem ...) would otherwise show a wider gap than the other letters."""
     from . import arabic as A
@@ -252,7 +252,8 @@ def arabic_word_space(glyphs):
     names.update(l for _, _, l in A.DLIG)
     b0 = (0 - Y0) // STEP
     out = {}
-    tight = int(round(48 * (glyphs['space'].advance / 278.0))) if 'space' in glyphs else 48
+    if tight is None:
+        tight = int(round(48 * (glyphs['space'].advance / 278.0))) if 'space' in glyphs else 48
     for n in names:
         g = glyphs.get(n)
         if g is None or not g.contours:

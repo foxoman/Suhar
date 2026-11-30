@@ -316,6 +316,8 @@ def make_skeleton_glyph(d: GDef, st: Style) -> GlyphOut:
         cx = (g.ink[0] + g.ink[2]) / 2
         _xh = getattr(st, 'xh', XH)
         top = CAP if (d.top == 'C' or (d.top is None and bb[3] > _xh + 60)) else _xh
+        if top == CAP and getattr(st, 'latmap', None) and _is_lower(d) and bb[3] > CAP + 15:
+            top = round(bb[3])            # an accent stands on the taller ascender
         g.anchors.setdefault('top', sk(cx, top))
         g.anchors.setdefault('bottom', sk(cx, 0))
     return g

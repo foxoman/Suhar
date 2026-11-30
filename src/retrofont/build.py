@@ -31,11 +31,49 @@ def mkstyle(fam, wght, italic, opsz=0.0, compat=False, grade=0.0, tatw=None, con
     return st
 
 
+def _stretch(k, top, new, cap=600.0):
+    """y map for one skeleton: the part between the baseline stroke and `top` is scaled to end at `new`; above it the
+    heights run on to `cap`, which stays (a stem keeps its height)"""
+    def f(y):
+        if y <= k:
+            return y
+        if y <= top:
+            return k + (y - k) * (new - k) / (top - k)
+        return new + (y - top) * (cap - new) / (cap - top) if y < cap else y
+    return f
+
+
+def _sans_latmap(y):
+    """lower-case ascenders stand 30 units above the capitals (b d f h k l), so that l and I, and words, differ more"""
+    return y if (y <= 520 or y > 712) else 520 + (y - 520) * (730 - 520) / (700 - 520)
+
+
+def screen_tuning(st, latin_only=False):
+    """Suhar for interfaces (2.9), after measuring it against IBM Plex Sans Arabic: larger loops for sad, tah and meem,
+    lower teeth, larger dots, a narrower word space, taller Latin ascenders."""
+    st.latmap = _sans_latmap
+    if latin_only:
+        return st
+    k = st.ns['k']
+    st.npar = dict(getattr(st, 'npar', None) or {}, rmap={
+        'sad': _stretch(k, 262.0, 286.0), 'tah': _stretch(k, 262.0, 286.0), 'meem': _stretch(k, 215.0 + k, 215.0 + k + 34.0, cap=900.0),
+        'beh': _stretch(k, 335.0, 310.0, cap=900.0), 'seen': _stretch(k, 290.0, 270.0, cap=900.0)})
+    # initial and medial meem sit on the baseline, as in other interface faces; the loop no longer hangs under the line
+    st.altspec = {
+        'meem.init': dict(spec="z 235,k+225 ~117.5,k+225 117.5,k+112.5 ~117.5,k 235,k ~352.5,k 352.5,k+112.5 ~352.5,k+225; 235,k 0,k", dy=k + 35.0, bdy=80.0 + k),
+        'meem.medi': dict(spec="z 190,k+205 ~77.5,k+205 77.5,k+102.5 ~77.5,k 190,k ~302.5,k 302.5,k+102.5 ~302.5,k+205; 380,k 0,k", aw=380, dy=205.0, bdy=205.0),
+    }
+    st.ns['q'] = st.ns['q'] * 1.08
+    st.spacef = getattr(st, 'spacef', 1.0) * 0.92
+    st.ar_tight = 26 if st.spacef > 0.9 else 20
+    return st
+
+
 def _mkstyle(fam, wght, italic, opsz=0.0, compat=False, grade=0.0, contrast=0.0):
     if fam == 'Cond':
         st = Style('Sans', wght, italic, opsz, compat, width=COND_WIDTH)
         st.spacef = 0.86
-        return st
+        return screen_tuning(st)
     if fam in ('Sahafa', 'SahafaH', 'SahafaC'):
         from . import sahafa
         return sahafa.style(wght, 'headline' if fam == 'SahafaH' else 'text', italic, compat, -1.0 if fam == 'SahafaC' else opsz, grade, contrast)
@@ -46,9 +84,11 @@ def _mkstyle(fam, wght, italic, opsz=0.0, compat=False, grade=0.0, contrast=0.0)
         st = Style('Sans', wght, italic, -1.0 if fam == 'NaskhC' else opsz, compat, grade=grade)
         st.contrast = contrast
         st.set_naskh()
+        screen_tuning(st, latin_only=True)
         st.display = fam == 'NaskhD'
         return st
-    return Style(fam, wght, italic, opsz, compat)
+    st = Style(fam, wght, italic, opsz, compat)
+    return screen_tuning(st) if fam == 'Sans' else st
 
 
 def static_styles():
@@ -113,7 +153,7 @@ def glyph_set(st, kern_from=None):
         smallcap_kerning(kerning, groups, gl)
         try:
             kerning.update(K.arabic_tails(gl))      # Arabic is upright-measured in its own style
-            kerning.update(K.arabic_word_space(gl))
+            kerning.update(K.arabic_word_space(gl, getattr(st, 'ar_tight', None)))
             kerning.update(K.hebrew(gl))
         except ImportError:
             pass
@@ -125,6 +165,11 @@ def make(st: Style, family_key: str):
     upright = None
     if st.italic and not st.mono:      # kerning is measured on the upright shapes
         up = Style(st.family, st.wght, False, st.opsz, st.compat, width=st.width, grade=getattr(st, 'grade', 0.0))
+        for _a in ('latmap', 'spacef', 'ar_tight') + (() if getattr(st, 'naskh', False) else ('npar',)):
+            if hasattr(st, _a):
+                setattr(up, _a, getattr(st, _a))
+        if not getattr(st, 'naskh', False):
+            up.ns['q'] = st.ns['q']
         if getattr(st, 'sahafa', None):
             from . import sahafa
             up = sahafa.style(st.wght, st.sahafa, False, st.compat, st.opsz, getattr(st, 'grade', 0.0), getattr(st, 'contrast', 0.0))

@@ -900,6 +900,24 @@ check('app fonts', 'SuharApp keeps every language (Greek, Cyrillic, Persian, Urd
       all(c in TTFont(os.path.join(APP, 'SuharApp-Regular.ttf')).getBestCmap() for c in (0x3A9, 0x416, 0x67E, 0x6D2)) and
       0x416 not in TTFont(os.path.join(APP, 'SuharAppLite-Regular.ttf')).getBestCmap())
 
+# ---- 2.9: Suhar tuned for interfaces ----
+for fn_ in ('Suhar-Regular', 'Suhar-Bold', 'Suhar-Italic', 'SuharCondensed-Regular'):
+    fs_ = TTFont(os.path.join(DIST, 'ttf', fn_ + '.ttf'))
+    mm_, mi_ = bounds(fs_, 'uni0645.medi'), bounds(fs_, 'uni0645.init')
+    check('interface', f'{fn_}: initial and medial meem sit on the baseline (nothing under the line) and their loop is at least 330 units tall', mm_[1] >= -2 and mi_[1] >= -2 and mm_[3] >= 330 and mi_[3] >= 330, (mm_, mi_))
+    sd_, tb_ = bounds(fs_, 'uni0635.init')[3], bounds(fs_, 'uni0628.init')[3]
+    check('interface', f'{fn_}: the loop of sad is at least as tall as a tooth of beh less 10 units', sd_ >= tb_ - 10, (sd_, tb_))
+    lh_, hh_ = bounds(fs_, 'l')[3], bounds(fs_, 'H')[3]
+    check('interface', f'{fn_}: the ascender of l stands 20 to 45 units above the capitals; the dot of i is not raised', 20 <= lh_ - hh_ <= 45 and bounds(fs_, 'i')[3] <= hh_ + 12, (lh_, hh_, bounds(fs_, 'i')[3]))
+    check('interface', f'{fn_}: an accent clears the taller ascender (l with acute is taller than l by at least 120)', bounds(fs_, 'lacute')[3] >= lh_ + 120, (bounds(fs_, 'lacute')[3], lh_))
+fs_ = TTFont(os.path.join(DIST, 'ttf', 'Suhar-Regular.ttf'))
+check('interface', 'Suhar: the word space is 256 units; Suhar Condensed 220; Suhar Mono keeps its cell', fs_['hmtx']['space'][0] == 256 and
+      TTFont(os.path.join(DIST, 'ttf', 'SuharCondensed-Regular.ttf'))['hmtx']['space'][0] == 220 and FM['hmtx']['space'][0] == FM['hmtx']['n'][0], fs_['hmtx']['space'][0])
+check('interface', 'Suhar Naskh keeps its medial meem under the line (the change is for the sans only), and takes the taller ascender', bounds(FN, 'uni0645.medi')[1] < -40 and bounds(FN, 'l')[3] >= 720, (bounds(FN, 'uni0645.medi'), bounds(FN, 'l')[3]))
+check('interface', 'Suhar Mono is unchanged in height (l is as tall as the capitals)', abs(bounds(FM, 'l')[3] - bounds(FM, 'H')[3]) <= 12, (bounds(FM, 'l')[3], bounds(FM, 'H')[3]))
+g_ = shape(reg, 'مَمْ')
+check('interface', 'Suhar: marks stand over the raised meem (fatha above the loop)', [x for x in g_ if x[0] == 'uni064E'][0][3] > 300, g_)
+
 # ---- word spacing in every proportional static font ----
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import wordspace as WS

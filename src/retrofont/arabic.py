@@ -144,11 +144,17 @@ def ar_fn(st: Style, d):
     npar = getattr(st, 'npar', None) or {}    # pen-treatment parameters; the defaults are those of Suhar Naskh
     _anch = (_alt[_rk].get('anch') if (msp and _alt and _rk in _alt and not st.mono) else None) or {}
     _ym = npar.get('ymap') if not (mark or inf.get('tab')) and ('jl' in inf or 'jr' in inf) else None
+    _rm = False                               # a map for this skeleton only (the sans families)
+    if _ym is None and npar.get('rmap') and not (mark or inf.get('tab')) and not st.mono and _rk:
+        _ym = npar['rmap'].get(_rk.split('.')[0])
+        _rm = _ym is not None
     _deep = npar.get('deep', 1.0)
     ymsp = False                              # proportions of the family applied to a shared skeleton
     if _ym and not msp and _rk in RASM and spec.startswith(RASM[_rk]['spec']):
-        msp = (naskh_spec(RASM[_rk]['spec'], inf), spec[len(RASM[_rk]['spec']):].lstrip(';'), 0.0)
+        msp = (naskh_spec(RASM[_rk]['spec'], inf) if getattr(st, 'naskh', False) else RASM[_rk]['spec'], spec[len(RASM[_rk]['spec']):].lstrip(';'), 0.0)
         ymsp = True
+    if _rm and not ymsp:
+        _ym = None
     _ymall = bool(_ym) and not msp
     _pm = npar.get('post') if (not mark and not inf.get('tab') and ('jl' in inf or 'jr' in inf) and not st.mono) else None
     _ymshape = _ymall and not _named
